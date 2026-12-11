@@ -1,3 +1,15 @@
+---
+title: "گوروتین‌ها و هم‌زمانی در زبان Go"
+seoTitle: "آموزش Goroutine در Go؛ هم‌زمانی، Channel و Scheduler"
+description: "در این مقاله با مفهوم گوروتین (Goroutine) در زبان Go، هم‌زمانی و موازی‌سازی، مدل زمان‌بندی M:N و M-P-G، کانال‌ها (Channel) و سازوکارهای جلوگیری از بن‌بست آشنا می‌شوید."
+tags:
+  - Go
+  - Goroutine
+  - هم‌زمانی
+  - Channel
+  - Concurrency
+---
+
 # Threads vs CPU Cores
 
 در واقع **CPU Cores** هسته‌های فیزیکی پردازنده هستند، در حالی که **Threads** دنباله‌ای از دستورات‌اند که توسط CPU اجرا می‌شوند.  
