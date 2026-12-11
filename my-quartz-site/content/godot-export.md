@@ -1,4 +1,5 @@
 ---
+title: "راهنمای خروجی Android از Godot و امضای APK"
 seoTitle: "راهنمای خروجی Android از Godot و امضای APK"
 description: "در این راهنما، فرایند ساخت خروجی Android از پروژه Godot، امضای debug APK و نصب آن روی دستگاه را می‌آموزید."
 tags:

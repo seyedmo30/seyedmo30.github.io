@@ -1,4 +1,5 @@
 ---
+title: "آموزش Transaction در PostgreSQL"
 seoTitle: "آموزش Transaction در PostgreSQL"
 description: "در این راهنما، مفهوم transaction در PostgreSQL و دستورهای پایه برای شروع کار با پایگاه‌داده را مرور می‌کنیم."
 tags:

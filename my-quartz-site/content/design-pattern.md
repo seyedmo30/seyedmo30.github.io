@@ -1,4 +1,5 @@
 ---
+title: "آموزش الگوهای طراحی و Creational Patterns"
 seoTitle: "آموزش الگوهای طراحی و Creational Patterns"
 description: "در این یادداشت، الگوهای طراحی Creational و راهکارهای آزموده‌شده برای ساخت کد خواناتر و توسعه‌پذیرتر معرفی می‌شوند."
 tags:

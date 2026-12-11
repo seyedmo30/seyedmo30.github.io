@@ -1,4 +1,5 @@
 ---
+title: "آموزش pgbench و بررسی Performance در PostgreSQL"
 seoTitle: "آموزش pgbench و بررسی Performance در PostgreSQL"
 description: "در این راهنما، کاربرد pgbench برای ساخت داده آزمایشی و سنجش عملکرد queryها و پایگاه‌داده PostgreSQL را می‌آموزید."
 tags:

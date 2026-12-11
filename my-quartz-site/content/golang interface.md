@@ -1,4 +1,5 @@
 ---
+title: "آموزش Interface در Go و پیاده‌سازی آن"
 seoTitle: "آموزش Interface در Go و پیاده‌سازی آن"
 description: "در این راهنما، مفهوم interface در Go و روش پیاده‌سازی implicit آن توسط structها و متدها را می‌آموزید."
 tags:

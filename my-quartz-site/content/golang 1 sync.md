@@ -1,4 +1,5 @@
 ---
+title: "آموزش Mutex در Go و رفع Race Condition"
 seoTitle: "آموزش Mutex در Go و رفع Race Condition"
 description: "در این راهنما، روش استفاده از mutex در Go برای محافظت از داده مشترک و جلوگیری از race condition بین goroutineها را می‌خوانید."
 tags:

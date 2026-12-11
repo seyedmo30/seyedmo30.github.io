@@ -1,4 +1,5 @@
 ---
+title: "آموزش تنظیم Config و فایل‌های Environment در پروژه"
 seoTitle: "آموزش تنظیم Config و فایل‌های Environment در پروژه"
 description: "در این راهنما، روش پیکربندی سرویس با فایل‌های environment و نگهداری امن تنظیمات پروژه را مرور می‌کنیم."
 tags:

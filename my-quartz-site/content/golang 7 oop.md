@@ -1,4 +1,5 @@
 ---
+title: "آموزش Struct Embedding در Go؛ جایگزین وراثت"
 seoTitle: "آموزش Struct Embedding در Go؛ جایگزین وراثت"
 description: "در این راهنما، تفاوت وراثت با struct embedding در Go و روش ترکیب رفتارها بدون inheritance کلاس‌ها را می‌خوانید."
 tags:

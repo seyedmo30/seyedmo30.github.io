@@ -1,4 +1,5 @@
 ---
+title: "آموزش مدیریت Error و Stack Trace در Go"
 seoTitle: "آموزش مدیریت Error و Stack Trace در Go"
 description: "در این یادداشت، روش خواندن و مدیریت error و stack trace برای عیب‌یابی برنامه‌های Go را مرور می‌کنیم."
 tags:

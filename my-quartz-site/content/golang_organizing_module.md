@@ -1,4 +1,5 @@
 ---
+title: "آموزش طراحی Go API و سازمان‌دهی Module"
 seoTitle: "آموزش طراحی Go API و سازمان‌دهی Module"
 description: "در این راهنما، روش طراحی API و سازمان‌دهی moduleهای Go با interfaceهای کوچک و قابل نگهداری را بررسی می‌کنیم."
 tags:

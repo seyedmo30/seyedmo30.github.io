@@ -1,4 +1,5 @@
 ---
+title: "آموزش HTTP Header و Content-Type برای API"
 seoTitle: "آموزش HTTP Header و Content-Type برای API"
 description: "در این یادداشت، کاربرد Content-Type و multipart/form-data برای ارسال داده فرم و فایل در درخواست‌های HTTP بررسی می‌شود."
 tags:

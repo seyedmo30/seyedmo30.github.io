@@ -1,4 +1,5 @@
 ---
+title: "آموزش نوشتن Function در PostgreSQL با PL/pgSQL"
 seoTitle: "آموزش نوشتن Function در PostgreSQL با PL/pgSQL"
 description: "در این یادداشت، نمونه تعریف function در PostgreSQL با زبان PL/pgSQL و نکته‌های نوشتن منطق در پایگاه‌داده را بررسی می‌کنیم."
 tags:

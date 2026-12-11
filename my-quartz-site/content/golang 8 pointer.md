@@ -1,4 +1,5 @@
 ---
+title: "آموزش Escape Analysis در Go و حافظه Stack و Heap"
 seoTitle: "آموزش Escape Analysis در Go و حافظه Stack و Heap"
 description: "در این راهنما، Escape Analysis در Go و تصمیم compiler برای نگهداری داده در stack یا heap را بررسی می‌کنیم."
 tags:

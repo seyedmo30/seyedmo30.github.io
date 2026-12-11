@@ -1,4 +1,5 @@
 ---
+title: "آموزش بهینه‌سازی Performance و Profiling در Go"
 seoTitle: "آموزش بهینه‌سازی Performance و Profiling در Go"
 description: "در این یادداشت، روش بررسی کندی و memory leak در Go و استفاده از ابزارهای profiling مانند pprof برای پیدا کردن گلوگاه را می‌آموزید."
 tags:

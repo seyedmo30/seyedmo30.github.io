@@ -1,4 +1,5 @@
 ---
+title: "آموزش Domain-Driven Design یا DDD"
 seoTitle: "آموزش Domain-Driven Design یا DDD"
 description: "در این راهنما، مفاهیم Domain-Driven Design و روش مدل‌سازی دامنه برای هم‌زبانی تیم محصول و توسعه را می‌خوانید."
 tags:

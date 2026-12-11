@@ -1,4 +1,5 @@
 ---
+title: "آموزش Go Runtime و مفاهیم Reflection"
 seoTitle: "آموزش Go Runtime و مفاهیم Reflection"
 description: "در این راهنما، نقش Go runtime در زمان‌بندی، حافظه و هم‌زمانی و کاربردهای reflection در زبان Go بررسی می‌شوند."
 tags:

@@ -1,4 +1,5 @@
 ---
+title: "آموزش Apache Airflow و اجرای Pipeline در ClickHouse"
 seoTitle: "آموزش Apache Airflow و اجرای Pipeline در ClickHouse"
 description: "در این راهنما، کاربرد Apache Airflow برای ساخت، زمان‌بندی و مدیریت pipelineهای داده و سرویس‌ها را می‌خوانید."
 tags:

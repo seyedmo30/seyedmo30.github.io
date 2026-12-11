@@ -1,4 +1,5 @@
 ---
+title: "سوالات مصاحبه Kafka و مفاهیم کاربردی کافکا"
 seoTitle: "سوالات مصاحبه Kafka و مفاهیم کاربردی کافکا"
 description: "در این یادداشت، نکته‌های پرتکرار مصاحبه Kafka درباره replication، offset، acknowledgment و نگهداری پیام مرور می‌شوند."
 tags:

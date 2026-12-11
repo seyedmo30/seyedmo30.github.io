@@ -1,4 +1,5 @@
 ---
+title: "آموزش gRPC و WebSocket در Go"
 seoTitle: "آموزش gRPC و WebSocket در Go"
 description: "در این راهنما، نکته‌های پیاده‌سازی APIهای gRPC و ارتباط WebSocket با زبان Go و ابزارهای protobuf را می‌خوانید."
 tags:

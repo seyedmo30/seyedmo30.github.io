@@ -1,4 +1,5 @@
 ---
+title: "آموزش Docker و دستورهای کاربردی؛ Cheat Sheet"
 seoTitle: "آموزش Docker و دستورهای کاربردی؛ Cheat Sheet"
 description: "در این برگه، دستورهای کاربردی Docker برای اجرای container، دریافت image و مدیریت سرویس‌ها را مرور می‌کنیم."
 tags:

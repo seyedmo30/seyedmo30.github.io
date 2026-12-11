@@ -1,4 +1,5 @@
 ---
+title: "سوالات مصاحبه Go و تمرین Live Coding"
 seoTitle: "سوالات مصاحبه Go و تمرین Live Coding"
 description: "در این یادداشت، نکته‌ها و تمرین‌های live coding برای مصاحبه برنامه‌نویسی Go، به‌ویژه کار با slice و index، گردآوری شده‌اند."
 tags:

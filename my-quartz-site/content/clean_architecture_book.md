@@ -1,4 +1,5 @@
 ---
+title: "آموزش Clean Architecture و طراحی Package در Go"
 seoTitle: "آموزش Clean Architecture و طراحی Package در Go"
 description: "در این یادداشت، اصول طراحی معماری تمیز و ساخت packageهای قابل استفاده مجدد برای کد خواناتر و نگهداری‌پذیرتر بررسی می‌شوند."
 tags:

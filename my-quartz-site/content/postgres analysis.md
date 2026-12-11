@@ -1,4 +1,5 @@
 ---
+title: "آموزش تحلیل داده و Query در PostgreSQL"
 seoTitle: "آموزش تحلیل داده و Query در PostgreSQL"
 description: "در این یادداشت، روش تحلیل داده با queryهای PostgreSQL و نکته‌های استفاده از قابلیت‌های SQL را مرور می‌کنیم."
 tags:

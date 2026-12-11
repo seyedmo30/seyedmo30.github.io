@@ -1,4 +1,5 @@
 ---
+title: "سوالات مصاحبه System Design و طراحی سیستم"
 seoTitle: "سوالات مصاحبه System Design و طراحی سیستم"
 description: "در این راهنما، سناریوهای مصاحبه System Design و راه‌حل‌هایی برای صف، provider، محدودیت نرخ و پردازش درخواست‌ها بررسی می‌شوند."
 tags:

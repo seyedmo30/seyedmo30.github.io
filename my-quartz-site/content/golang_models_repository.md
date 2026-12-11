@@ -1,4 +1,5 @@
 ---
+title: "آموزش Repository و بهینه‌سازی Queryهای ORM در Go"
 seoTitle: "آموزش Repository و بهینه‌سازی Queryهای ORM در Go"
 description: "در این یادداشت، الگوهای بارگذاری داده و مدیریت join در ORM و repository برای کاهش queryهای غیرضروری پایگاه‌داده مرور می‌شوند."
 tags:

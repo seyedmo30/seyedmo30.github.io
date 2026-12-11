@@ -1,4 +1,5 @@
 ---
+title: "آموزش Postman و مدیریت API Collection"
 seoTitle: "آموزش Postman و مدیریت API Collection"
 description: "در این راهنما، روش ساخت collection در Postman برای سازمان‌دهی endpointها و آزمایش درخواست‌های API را می‌آموزید."
 tags:

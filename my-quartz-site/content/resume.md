@@ -1,4 +1,5 @@
 ---
+title: "رزومه Mostafa Hosseini؛ توسعه‌دهنده نرم‌افزار"
 seoTitle: "رزومه Mostafa Hosseini؛ توسعه‌دهنده نرم‌افزار"
 description: "در این صفحه، رزومه و اطلاعات حرفه‌ای Mostafa Hosseini در حوزه توسعه نرم‌افزار و برنامه‌نویسی ارائه شده است."
 tags:

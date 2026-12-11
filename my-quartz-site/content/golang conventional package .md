@@ -1,4 +1,5 @@
 ---
+title: "آموزش Repository و دسترسی به Database در Go"
 seoTitle: "آموزش Repository و دسترسی به Database در Go"
 description: "در این یادداشت، الگوی Repository و روش سازمان‌دهی دسترسی به database در برنامه‌های Go بررسی می‌شوند."
 tags:

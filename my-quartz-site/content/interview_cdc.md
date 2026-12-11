@@ -1,4 +1,5 @@
 ---
+title: "سوالات مصاحبه CDC در PostgreSQL"
 seoTitle: "سوالات مصاحبه CDC در PostgreSQL"
 description: "در این راهنما، سوالات مصاحبه درباره CDC در PostgreSQL، انتقال تغییرات، سناریوهای عملی و عیب‌یابی محیط production مرور می‌شوند."
 tags:

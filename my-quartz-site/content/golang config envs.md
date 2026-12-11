@@ -1,4 +1,5 @@
 ---
+title: "آموزش مدیریت Config و Environment در Go"
 seoTitle: "آموزش مدیریت Config و Environment در Go"
 description: "در این راهنما، روش مدیریت پیکربندی برنامه Go با مقدارهای پیش‌فرض، متغیرهای محیطی و اعتبارسنجی فیلدها را می‌آموزید."
 tags:

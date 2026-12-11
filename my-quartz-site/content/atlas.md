@@ -1,4 +1,5 @@
 ---
+title: "آموزش schema و تغییرات در Atlas"
 seoTitle: "آموزش schema و تغییرات در Atlas"
 description: "در این یادداشت، روش مدیریت schema و اعمال تغییرات پایگاه‌داده با Atlas و نکته‌های پیاده‌سازی آن را مرور می‌کنیم."
 tags:

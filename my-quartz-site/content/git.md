@@ -1,4 +1,5 @@
 ---
+title: "آموزش حل Rebase Conflict در Git"
 seoTitle: "آموزش حل Rebase Conflict در Git"
 description: "در این راهنما، مراحل حل conflict هنگام rebase در Git و حفظ تاریخچه commitها را قدم‌به‌قدم مرور می‌کنیم."
 tags:

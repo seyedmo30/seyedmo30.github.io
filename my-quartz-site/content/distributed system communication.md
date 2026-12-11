@@ -1,4 +1,5 @@
 ---
+title: "راهنمای ارتباط سرویس‌ها با gRPC و Kafka"
 seoTitle: "راهنمای ارتباط سرویس‌ها با gRPC و Kafka"
 description: "در این راهنما، روش انتخاب ارتباط request-response با gRPC یا پیام‌رسانی با Kafka برای سرویس‌های توزیع‌شده را می‌آموزید."
 tags:

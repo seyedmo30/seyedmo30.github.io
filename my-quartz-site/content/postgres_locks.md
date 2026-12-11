@@ -1,4 +1,5 @@
 ---
+title: "آموزش Lock و وابستگی جدول‌ها در PostgreSQL"
 seoTitle: "آموزش Lock و وابستگی جدول‌ها در PostgreSQL"
 description: "در این راهنما، طراحی transaction و مدیریت lock در جدول‌های مرتبط PostgreSQL با Foreign Key و وابستگی والد و فرزند بررسی می‌شوند."
 tags:

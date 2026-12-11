@@ -1,4 +1,5 @@
 ---
+title: "آموزش الگوهای هم‌زمانی در Go؛ Concurrency Patterns"
 seoTitle: "آموزش الگوهای هم‌زمانی در Go؛ Concurrency Patterns"
 description: "در این راهنما، الگوهای هم‌زمانی Go مانند Generator، Pipeline، Worker Pool و Fan-In/Fan-Out را با goroutine و channel مرور می‌کنیم."
 tags:

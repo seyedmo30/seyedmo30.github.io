@@ -1,4 +1,5 @@
 ---
+title: "آموزش Logging در Go و طراحی Log کاربردی"
 seoTitle: "آموزش Logging در Go و طراحی Log کاربردی"
 description: "در این یادداشت، اصول ثبت logهای روشن و قابل عیب‌یابی برای سرویس‌های Go در محیط توسعه و production بررسی می‌شوند."
 tags:

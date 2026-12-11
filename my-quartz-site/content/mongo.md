@@ -1,4 +1,5 @@
 ---
+title: "راهنمای اتصال به MongoDB با mongosh"
 seoTitle: "راهنمای اتصال به MongoDB با mongosh"
 description: "در این یادداشت، روش اتصال به MongoDB با mongosh و ساخت connection string شامل نام کاربری، رمز و authSource را می‌آموزید."
 tags:

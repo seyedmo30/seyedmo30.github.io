@@ -1,4 +1,5 @@
 ---
+title: "سوالات مصاحبه PostgreSQL، Transaction و pgx"
 seoTitle: "سوالات مصاحبه PostgreSQL، Transaction و pgx"
 description: "در این مجموعه، سوالات مصاحبه PostgreSQL درباره تراکنش، lock و برنامه‌نویسی با pgx همراه با پاسخ و مثال‌های کاربردی آمده‌اند."
 tags:
