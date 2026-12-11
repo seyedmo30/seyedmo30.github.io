@@ -1,3 +1,11 @@
+---
+seoTitle: "آموزش Repository و دسترسی به Database در Go"
+description: "در این یادداشت، الگوی Repository و روش سازمان‌دهی دسترسی به database در برنامه‌های Go بررسی می‌شوند."
+tags:
+  - "Go"
+  - "Repository Pattern"
+  - "Database"
+---
 # Repository - DB
 
 با این که ORM در Go همیشه کامل‌ترین راه نیست، اما در برخی موارد کاربرد دارد.

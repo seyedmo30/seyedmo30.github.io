@@ -1,3 +1,11 @@
+---
+seoTitle: "آموزش انتشار Frontend با GitHub Pages"
+description: "در این یادداشت، روش استفاده از branchهای GitHub برای نگهداری کد و انتشار نسخه buildشده سایت را می‌آموزید."
+tags:
+  - "Frontend"
+  - "GitHub Pages"
+  - "استقرار"
+---
 # front end
 
 ## nuxt

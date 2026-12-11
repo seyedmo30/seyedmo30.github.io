@@ -1,3 +1,11 @@
+---
+seoTitle: "راهنمای خروجی Android از Godot و امضای APK"
+description: "در این راهنما، فرایند ساخت خروجی Android از پروژه Godot، امضای debug APK و نصب آن روی دستگاه را می‌آموزید."
+tags:
+  - "Godot"
+  - "Android"
+  - "راهنمای فنی"
+---
 # Pulley — Android Export, Signing & Debugging
 
 A reproducible Ubuntu workflow for exporting the **Pulley** Godot 4.7.2 project, signing a debug APK, and installing it on a Xiaomi Redmi 15.

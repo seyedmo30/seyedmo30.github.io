@@ -1,3 +1,11 @@
+---
+seoTitle: "آموزش HTTP Header و Content-Type برای API"
+description: "در این یادداشت، کاربرد Content-Type و multipart/form-data برای ارسال داده فرم و فایل در درخواست‌های HTTP بررسی می‌شود."
+tags:
+  - "HTTP"
+  - "API"
+  - "Backend"
+---
 ## Content-Type
 یکی از مهمترین هدر ها ، مشخص می کند فرمت بادی چیست همچنین دیکد را هم می توانیم آپشنال بیفزاییم . با توجه به اینکه HTTP ی ما  request یا response است ، موارد استفاده متفاوت است ( تمام موارد هم برای درخواست هم برای پاسخ می توان استفاده کرد ) .
 ### request

@@ -1,3 +1,11 @@
+---
+seoTitle: "راهنمای Elasticsearch و ابزارهای ELK برای توسعه‌دهنده‌ها"
+description: "در این یادداشت، نمونه تنظیمات و دستورهای توسعه با Elasticsearch و ابزارهای مجموعه ELK گردآوری شده‌اند."
+tags:
+  - "Elasticsearch"
+  - "ELK"
+  - "DevOps"
+---
 
 PUT /test13
 {

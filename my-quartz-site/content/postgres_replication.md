@@ -1,3 +1,11 @@
+---
+seoTitle: "آموزش Logical Replication در PostgreSQL"
+description: "در این یادداشت، پیکربندی logical replication در PostgreSQL، انتقال تغییرات و نکته‌های حفظ سازگاری داده مرور می‌شوند."
+tags:
+  - "PostgreSQL"
+  - "Replication"
+  - "Database"
+---
 
 ### wal
 

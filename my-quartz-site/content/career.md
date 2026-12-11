@@ -1,3 +1,10 @@
+---
+seoTitle: "فرصت‌های شغلی و مسیر کاری در فناوری"
+description: "این صفحه پیوندهایی برای جست‌وجوی فرصت‌های شغلی حوزه فناوری و توسعه نرم‌افزار ارائه می‌کند."
+tags:
+  - "مسیر شغلی"
+  - "استخدام"
+---
 [https://career.snapp.ir/](https://career.snapp.ir/)
 
 [https://www.alibaba.ir/jobs/list/](https://www.alibaba.ir/jobs/list/)

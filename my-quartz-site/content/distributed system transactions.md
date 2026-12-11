@@ -1,3 +1,11 @@
+---
+seoTitle: "آموزش Distributed Transactions در معماری Microservices"
+description: "در این یادداشت، تراکنش‌های توزیع‌شده، الگوی database-per-service و روش مدیریت سازگاری داده در Microservices را می‌خوانید."
+tags:
+  - "Distributed Transactions"
+  - "Microservices"
+  - "پایگاه‌داده"
+---
 # دیستریبیوت ترنس‌اکشن‌ها (Distributed Transactions)
 
 

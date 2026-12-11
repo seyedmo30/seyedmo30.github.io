@@ -17,7 +17,6 @@ Thumbs.db
 # Node / build system
 
 node_modules/
-package-lock.json
 yarn.lock
 .pnpm-store/
 dist/

@@ -1,3 +1,11 @@
+---
+seoTitle: "آموزش Query و جست‌وجو در Elasticsearch"
+description: "در این یادداشت، queryهای Elasticsearch برای شمارش و بازیابی documentهای index را بررسی می‌کنیم."
+tags:
+  - "Elasticsearch"
+  - "جست‌وجو"
+  - "Backend"
+---
 تعداد داکیومنت های ایندکس
 
 http://localhost:9200/exploit/_count

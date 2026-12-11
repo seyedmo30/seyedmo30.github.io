@@ -1,3 +1,11 @@
+---
+seoTitle: "تفاوت معماری Microservices و SOA"
+description: "در این یادداشت، تفاوت معماری Microservices و SOA، ارتباط سرویس‌ها و نقش Enterprise Service Bus را بررسی می‌کنیم."
+tags:
+  - "معماری نرم‌افزار"
+  - "Microservices"
+  - "SOA"
+---
 
 ### انواع معماری
 

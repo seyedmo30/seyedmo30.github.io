@@ -1,3 +1,11 @@
+---
+seoTitle: "آموزش Unit Test و تست تابع در Go"
+description: "در این راهنما، روش نوشتن unit test برای تابع‌ها و بخش‌های کوچک برنامه با ابزارهای تست زبان Go را مرور می‌کنیم."
+tags:
+  - "Go"
+  - "Testing"
+  - "Unit Test"
+---
 #  test
 
 

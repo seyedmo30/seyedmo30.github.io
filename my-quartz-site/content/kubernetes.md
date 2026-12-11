@@ -1,3 +1,11 @@
+---
+seoTitle: "آموزش مفاهیم Kubernetes و اجزای Cluster"
+description: "در این راهنما، مفاهیم پایه Kubernetes، نقش nodeها و اجزای اصلی cluster برای مدیریت برنامه‌های containerized معرفی می‌شوند."
+tags:
+  - "Kubernetes"
+  - "Docker"
+  - "DevOps"
+---
 # Kubernetes Concepts
 
 ### Cluster

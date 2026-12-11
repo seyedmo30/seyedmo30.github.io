@@ -1,3 +1,11 @@
+---
+seoTitle: "آموزش Redis و روش‌های کاربردی Cache"
+description: "در این راهنما، روش‌های استفاده از Redis برای شمارنده‌ها، ذخیره موقت داده و بهبود عملکرد سرویس‌ها را مرور می‌کنیم."
+tags:
+  - "Redis"
+  - "Cache"
+  - "Backend"
+---
 ## redis methods
 
 ### INCR

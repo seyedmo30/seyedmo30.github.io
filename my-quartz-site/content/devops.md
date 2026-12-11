@@ -1,3 +1,11 @@
+---
+seoTitle: "آموزش CI/CD، GitOps و استقرار با Argo CD"
+description: "در این راهنما، مفهوم GitOps و ثبت repositoryها برای مدیریت و استقرار خودکار برنامه‌ها با Argo CD را مرور می‌کنیم."
+tags:
+  - "DevOps"
+  - "CI/CD"
+  - "Argo CD"
+---
 # ci/cd
 
 ![Description of the image](images/cicd.png)

@@ -1,3 +1,11 @@
+---
+seoTitle: "راهنمای اتصال به MongoDB با mongosh"
+description: "در این یادداشت، روش اتصال به MongoDB با mongosh و ساخت connection string شامل نام کاربری، رمز و authSource را می‌آموزید."
+tags:
+  - "MongoDB"
+  - "mongosh"
+  - "Database"
+---
 محیط cli و کانکشن استرینگ :
 mongosh mongodb://user:password@127.0.0.1:27017/db?authSource=admin
 

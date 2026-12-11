@@ -1,3 +1,11 @@
+---
+seoTitle: "آموزش MinIO و ذخیره‌سازی Object Storage"
+description: "در این راهنما، مفاهیم bucket و object در MinIO و روش استفاده از ذخیره‌سازی سازگار با S3 را مرور می‌کنیم."
+tags:
+  - "MinIO"
+  - "Object Storage"
+  - "S3"
+---
 یه ابزار خوب برای استوریج دیتا
 ### concepts
 + Bucket - شبیه با فولدر است و برای دسته بندی فایل ها  است

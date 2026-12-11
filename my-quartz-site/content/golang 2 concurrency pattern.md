@@ -1,3 +1,12 @@
+---
+seoTitle: "آموزش الگوهای هم‌زمانی در Go؛ Concurrency Patterns"
+description: "در این راهنما، الگوهای هم‌زمانی Go مانند Generator، Pipeline، Worker Pool و Fan-In/Fan-Out را با goroutine و channel مرور می‌کنیم."
+tags:
+  - "Go"
+  - "Concurrency"
+  - "Goroutine"
+  - "مصاحبه"
+---
 # پترن‌های هم‌زمانی در Go
 
 در این بخش با مهم‌ترین الگوهای هم‌زمانی (Concurrency Patterns) در زبان Go آشنا می‌شویم که شامل Generator، FanIn، FanOut، Pipeline، Worker Pool و سایر الگوهای مرتبط با مدیریت گوروتین و چنل‌ها هستند.

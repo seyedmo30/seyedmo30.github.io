@@ -1,3 +1,11 @@
+---
+seoTitle: "آموزش pgbench و بررسی Performance در PostgreSQL"
+description: "در این راهنما، کاربرد pgbench برای ساخت داده آزمایشی و سنجش عملکرد queryها و پایگاه‌داده PostgreSQL را می‌آموزید."
+tags:
+  - "PostgreSQL"
+  - "pgbench"
+  - "Performance"
+---
 # pgbench
 
 یکی از ابزار های خوب برای seed - dummy data - و نمایش تعداد و سرعت همین ابزار هست

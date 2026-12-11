@@ -1,3 +1,11 @@
+---
+seoTitle: "آموزش String، Byte و Buffer در Go"
+description: "در این یادداشت، تفاوت string و byte slice و روش کار با buffer، reader و writer در زبان Go مرور می‌شود."
+tags:
+  - "Go"
+  - "String"
+  - "Buffer"
+---
 # Strings vs Byte Slices
 
 - **Strings** در Go **immutable** هستند؛ هر بار که تغییر کنند، مکانشان در حافظه تغییر می‌کند.  

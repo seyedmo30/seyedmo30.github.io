@@ -1,3 +1,11 @@
+---
+seoTitle: "راهنمای نوشتار Markdown فارسی برای عامل‌های پروژه"
+description: "این صفحه دستورالعمل‌های نوشتن مستندات فارسی و رعایت اصول SEO در پروژه را برای عامل‌های نرم‌افزاری توضیح می‌دهد."
+tags:
+  - "Markdown"
+  - "مستندسازی"
+noindex: true
+---
 Add the following persistent documentation rule to the project's root AGENTS.md.
 Create the file if missing. Preserve all existing instructions and avoid duplicating
 an equivalent rule.

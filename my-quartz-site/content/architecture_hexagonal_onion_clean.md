@@ -1,3 +1,10 @@
+---
+seoTitle: "آموزش معماری Clean، Hexagonal و Onion"
+description: "در این راهنما، ارتباط معماری Clean، Hexagonal و Onion و نقش لایه‌ها و وابستگی‌ها در طراحی نرم‌افزار را می‌خوانید."
+tags:
+  - "معماری نرم‌افزار"
+  - "Clean Architecture"
+---
 # common architecture
 
 

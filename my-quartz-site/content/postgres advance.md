@@ -1,3 +1,11 @@
+---
+seoTitle: "آموزش Shared Buffer و Index در PostgreSQL"
+description: "در این راهنما، shared buffer، پردازش query، cache و indexing در PostgreSQL و اثر آن‌ها بر خواندن و نوشتن داده را بررسی می‌کنیم."
+tags:
+  - "PostgreSQL"
+  - "Database"
+  - "Performance"
+---
 # PostgreSQL — Shared Buffer, Cache, Query Processor & Indexing
 
 

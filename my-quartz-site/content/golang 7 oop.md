@@ -1,3 +1,11 @@
+---
+seoTitle: "آموزش Struct Embedding در Go؛ جایگزین وراثت"
+description: "در این راهنما، تفاوت وراثت با struct embedding در Go و روش ترکیب رفتارها بدون inheritance کلاس‌ها را می‌خوانید."
+tags:
+  - "Go"
+  - "OOP"
+  - "مصاحبه"
+---
 # Inheritance vs Embedding in Go
 
 در Go مفهومی به نام وراثت کلاس‌ها وجود ندارد. به جای آن از **struct embedding** استفاده می‌کنیم.

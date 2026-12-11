@@ -1,3 +1,11 @@
+---
+seoTitle: "آموزش Lock و وابستگی جدول‌ها در PostgreSQL"
+description: "در این راهنما، طراحی transaction و مدیریت lock در جدول‌های مرتبط PostgreSQL با Foreign Key و وابستگی والد و فرزند بررسی می‌شوند."
+tags:
+  - "PostgreSQL"
+  - "Lock"
+  - "Transaction"
+---
 # راهنمای قفل‌ها و وابستگی جدول‌ها در PostgreSQL
 
 ## هدف و محدودهٔ راهنما

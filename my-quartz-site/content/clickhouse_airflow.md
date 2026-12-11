@@ -1,3 +1,11 @@
+---
+seoTitle: "آموزش Apache Airflow و اجرای Pipeline در ClickHouse"
+description: "در این راهنما، کاربرد Apache Airflow برای ساخت، زمان‌بندی و مدیریت pipelineهای داده و سرویس‌ها را می‌خوانید."
+tags:
+  - "Apache Airflow"
+  - "ClickHouse"
+  - "Data Pipeline"
+---
 # airflow
 
 ایرفلو ابزاری هست برای ایجاد پایپلاین برای اجرای سرویس ها و مدیریت آنها و زمان بندی کردن اجرای آنها .

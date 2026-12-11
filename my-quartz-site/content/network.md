@@ -1,3 +1,11 @@
+---
+seoTitle: "آموزش مفاهیم شبکه و NAT برای توسعه‌دهنده‌ها"
+description: "در این راهنما، مفاهیم IP خصوصی و عمومی، اتصال اینترنت و Network Address Translation یا NAT را مرور می‌کنیم."
+tags:
+  - "شبکه"
+  - "NAT"
+  - "مبانی"
+---
 
 # NETWORK
 

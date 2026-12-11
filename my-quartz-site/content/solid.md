@@ -1,3 +1,11 @@
+---
+seoTitle: "آموزش اصول SOLID؛ اصل Single Responsibility"
+description: "در این یادداشت، اصول SOLID و اصل Single Responsibility در طراحی ماژول‌ها و نوشتن کد قابل نگهداری را مرور می‌کنیم."
+tags:
+  - "SOLID"
+  - "طراحی نرم‌افزار"
+  - "برنامه‌نویسی"
+---
 سالید مجموعه اصولی است که اسکوپ آن پایین تر از معماری و در سطح ماژول است
 
 # Single Responsibility

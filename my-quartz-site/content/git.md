@@ -1,3 +1,11 @@
+---
+seoTitle: "آموزش حل Rebase Conflict در Git"
+description: "در این راهنما، مراحل حل conflict هنگام rebase در Git و حفظ تاریخچه commitها را قدم‌به‌قدم مرور می‌کنیم."
+tags:
+  - "Git"
+  - "مصاحبه برنامه‌نویسی"
+  - "راهنمای دستورها"
+---
 ### merge vs rebase
 توجه شه که هیچ ربطی به کانفلیت ندارن اینا
 
