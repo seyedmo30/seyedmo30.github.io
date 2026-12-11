@@ -26,6 +26,8 @@ build/
 # Quartz build output
 
 public/
+devlog/
+site_dist/
 .quartz-cache/
 .cache/
 quartz.log
