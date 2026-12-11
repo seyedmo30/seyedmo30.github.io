@@ -5,6 +5,7 @@ import { googleFontHref, googleFontSubsetHref } from "../util/theme"
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import { unescapeHTML } from "../util/escape"
 import { CustomOgImagesEmitterName } from "../plugins/emitters/ogImage"
+import { absolutePageUrl, normalizeCanonical, resolveDescription, resolveSeoTitle, safeJsonLd } from "../util/seo"
 export default (() => {
   const Head: QuartzComponent = ({
     cfg,
@@ -13,12 +14,12 @@ export default (() => {
     ctx,
   }: QuartzComponentProps) => {
     const titleSuffix = cfg.pageTitleSuffix ?? ""
-    const title =
-      (fileData.frontmatter?.title ?? i18n(cfg.locale).propertyDefaults.title) + titleSuffix
-    const description =
-      fileData.frontmatter?.socialDescription ??
-      fileData.frontmatter?.description ??
-      unescapeHTML(fileData.description?.trim() ?? i18n(cfg.locale).propertyDefaults.description)
+    const title = resolveSeoTitle(fileData.frontmatter?.seoTitle, fileData.frontmatter?.title, i18n(cfg.locale).propertyDefaults.title) + titleSuffix
+    const description = resolveDescription(
+      fileData.frontmatter?.socialDescription ?? fileData.frontmatter?.description,
+      unescapeHTML(fileData.description?.trim() ?? ""),
+      i18n(cfg.locale).propertyDefaults.description,
+    )
 
     const { css, js, additionalHead } = externalResources
 
@@ -29,7 +30,9 @@ export default (() => {
 
     // Url of current page
     const socialUrl =
-      fileData.slug === "404" ? url.toString() : joinSegments(url.toString(), fileData.slug!)
+      fileData.slug === "404" ? url.toString() : absolutePageUrl(cfg.baseUrl ?? "www.mo30.ir", fileData.slug!)
+    const canonical = normalizeCanonical(fileData.frontmatter?.canonicalURL, socialUrl)
+    const isArticle = Boolean(fileData.filePath && fileData.slug !== "index" && !fileData.slug?.startsWith("tags/"))
 
     const usesCustomOgImage = ctx.cfg.plugins.emitters.some(
       (e) => e.name === CustomOgImagesEmitterName,
@@ -55,7 +58,7 @@ export default (() => {
 
         <meta name="og:site_name" content={cfg.pageTitle}></meta>
         <meta property="og:title" content={title} />
-        <meta property="og:type" content="website" />
+        <meta property="og:type" content={isArticle ? "article" : "website"} />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content={title} />
         <meta name="twitter:description" content={description} />
@@ -77,13 +80,31 @@ export default (() => {
         {cfg.baseUrl && (
           <>
             <meta property="twitter:domain" content={cfg.baseUrl}></meta>
-            <meta property="og:url" content={socialUrl}></meta>
-            <meta property="twitter:url" content={socialUrl}></meta>
+            <meta property="og:url" content={canonical}></meta>
+            <meta property="twitter:url" content={canonical}></meta>
           </>
         )}
 
         <link rel="icon" href={iconPath} />
         <meta name="description" content={description} />
+        <link rel="canonical" href={canonical} />
+        {fileData.frontmatter?.author && <meta name="author" content={fileData.frontmatter.author} />}
+        <meta name="robots" content={fileData.frontmatter?.noindex === true ? "noindex, nofollow" : "index, follow"} />
+        {isArticle && (
+          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd({
+            "@context": "https://schema.org",
+            "@type": "BlogPosting",
+            headline: fileData.frontmatter?.seoTitle ?? fileData.frontmatter?.title ?? title,
+            description,
+            ...(fileData.frontmatter?.image ? { image: new URL(fileData.frontmatter.image, `https://${cfg.baseUrl}/`).toString() } : {}),
+            ...(fileData.frontmatter?.author ? { author: { "@type": "Person", name: fileData.frontmatter.author } } : {}),
+            ...(fileData.frontmatter?.tags?.length ? { keywords: fileData.frontmatter.tags } : {}),
+            ...(fileData.frontmatter?.published ? { datePublished: new Date(fileData.frontmatter.published).toISOString() } : {}),
+            ...(fileData.frontmatter?.modified ? { dateModified: new Date(fileData.frontmatter.modified).toISOString() } : {}),
+            mainEntityOfPage: { "@type": "WebPage", "@id": canonical },
+            publisher: { "@type": "Organization", name: cfg.pageTitle, url: `https://${cfg.baseUrl}/` },
+          }) }} />
+        )}
         <meta name="generator" content="Quartz" />
 
         {css.map((resource) => CSSResourceToStyleElement(resource, true))}
