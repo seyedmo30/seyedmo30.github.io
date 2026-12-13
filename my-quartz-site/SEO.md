@@ -30,4 +30,4 @@ noindex: false
 ---
 ```
 
-To validate, run `npm test` and `npx quartz build -d content`. Inspect `public/<route>/index.html`, `public/sitemap.xml`, and `public/robots.txt` for metadata and emitted URLs.
+To validate, run `npm test` and `npx quartz build -d content`. Inspect `public/<route>/index.html` and `public/sitemap.xml` for metadata and emitted URLs. The deployment workflow copies the repository root `robots.txt` to the domain root; it points crawlers to the Quartz sitemap at `/devlog/sitemap.xml`.
