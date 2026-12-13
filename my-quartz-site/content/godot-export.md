@@ -1,7 +1,7 @@
 ---
 title: "راهنمای خروجی Android از Godot و امضای APK"
 seoTitle: "راهنمای خروجی Android از Godot و امضای APK"
-description: "در این راهنما، فرایند ساخت خروجی Android از پروژه Godot، امضای debug APK و نصب آن روی دستگاه را می‌آموزید."
+description: "در این راهنما، تنظیم خروجی Android در Godot، ساخت کلید Debug، امضای APK، نصب روی گوشی و عیب‌یابی بررسی می‌شوند."
 tags:
   - "Godot"
   - "Android"
@@ -11,7 +11,7 @@ tags:
 
 A reproducible Ubuntu workflow for exporting the **Pulley** Godot 4.7.2 project, signing a debug APK, and installing it on a Xiaomi Redmi 15.
 
-## 1. Known working environment
+## محیط آماده برای خروجی Android
 
 | Item | Value |
 | --- | --- |
@@ -28,7 +28,7 @@ A reproducible Ubuntu workflow for exporting the **Pulley** Godot 4.7.2 project,
 
 These are the values observed in the working setup. The Ubuntu SDK packages are older than current Google SDK releases; the exact Android export requirements depend on the selected Godot export configuration.
 
-## 2. One-time dependency setup
+## نصب وابستگی‌های خروجی Android
 
 ```bash
 sudo apt update
@@ -56,7 +56,7 @@ export ANDROID_SDK_ROOT=/usr/lib/android-sdk
 
 The Android SDK variables are **optional for the manual `apksigner`/`adb` steps**; Godot's own Android export settings must point to usable paths. Do not assume that the distro SDK contains modern `sdkmanager`, platform 35/36, or all build tools required for Gradle-based exports.
 
-## 3. Godot templates and Android export configuration
+## تنظیم قالب‌ها و خروجی Android در Godot
 
 Confirm the installed Godot export templates:
 
@@ -79,7 +79,7 @@ grep -E '^\[preset|^name=|^platform=' export_presets.cfg
 
 Use the exact `name=` value in the CLI command. The preset must export project scenes and resources. If using the Godot GUI, select the Android preset, choose **Export Project**, enable **Export With Debug**, and save as `pulley-debug.apk`.
 
-## 4. One-time debug keystore setup
+## ساخت کلید امضای Debug
 
 The working keystore already exists. Verify it rather than regenerating it:
 
@@ -104,7 +104,7 @@ keytool -genkeypair -v \
 
 **Do not recreate or replace an existing keystore casually.** Updates signed with a different key may not install over the old app. This debug key is for development, not Play Store production releases.
 
-## 5. Export the actual Pulley project
+## گرفتن خروجی از پروژهٔ Pulley
 
 From Godot GUI: **Project → Export → Android → Export Project**, check **Export With Debug**, and output `pulley-debug.apk` into the project directory.
 
@@ -129,7 +129,7 @@ ls -lh /home/ssd/projects/pulley/godot/pulley-debug.apk
 
 **Do not sign** `~/.local/share/godot/export_templates/4.7.2.stable/android_debug.apk` as if it were the game: that is an engine export template and lacks Pulley's exported project data. Installing the signed template previously caused `Unable to setup the Godot engine! Aborting...`.
 
-## 6. Sign the exported APK
+## امضای فایل APK
 
 ```bash
 cd /home/ssd/projects/pulley/godot
@@ -157,7 +157,7 @@ Inspect app metadata:
 aapt dump badging pulley-debug-signed.apk | grep -E "^(package:|application-label:|sdkVersion:|targetSdkVersion:)"
 ```
 
-## 7. Connect the Redmi 15
+## اتصال گوشی Redmi 15
 
 On the phone, enable **Settings → About phone → tap HyperOS/OS version seven times**. Then enable **Settings → Additional settings → Developer options → USB debugging**. If required by HyperOS, enable **Install via USB** and approve installation prompts. No root or unlocked bootloader is required.
 
@@ -169,7 +169,7 @@ adb devices -l
 
 Expected: a device line such as `198b3d4b device ... model:25062RN2DA`. If the status is `unauthorized`, approve the USB debugging prompt on the unlocked phone.
 
-## 8. Install and launch
+## نصب و اجرای برنامه
 
 ```bash
 cd /home/ssd/projects/pulley/godot
@@ -189,7 +189,7 @@ adb shell monkey -p "$PACKAGE" 1
 
 If `INSTALL_FAILED_USER_RESTRICTED` appears, unlock the phone, enable HyperOS **Install via USB**, and approve the prompt. If `INSTALL_FAILED_UPDATE_INCOMPATIBLE` appears, the previously installed app may have been signed with another key; uninstalling it deletes its local app data.
 
-## 9. Debugging
+## عیب‌یابی خروجی Android
 
 Clear previous logs:
 
@@ -211,7 +211,7 @@ adb logcat -d -v time > /home/ssd/projects/pulley/godot/android-debug.log
 
 ADB logs are useful for errors and crashes. For live scene inspection and Godot breakpoints, configure a compatible **debug export** and Godot's remote debugger; logcat alone does not provide those features.
 
-## 10. Repeat after each game change
+## تکرار خروجی پس از تغییر بازی
 
 Run this after exporting a fresh `pulley-debug.apk` from Godot:
 
@@ -238,7 +238,7 @@ adb shell monkey -p "$PACKAGE" 1
 
 **Caution:** `--ks-pass pass:android` and `--key-pass pass:android` expose the standard development password in command history and process arguments. Acceptable for a local debug key, but do not use this pattern with production signing secrets.
 
-## 11. Troubleshooting summary
+## خلاصهٔ رفع خطاهای خروجی
 
 | Symptom | Likely cause / action |
 | --- | --- |

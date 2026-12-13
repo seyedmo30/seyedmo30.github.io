@@ -1,7 +1,7 @@
 ---
 title: "آموزش مفاهیم پایه‌ای Go برای برنامه‌نویسی"
 seoTitle: "آموزش مفاهیم پایه‌ای Go برای برنامه‌نویسی"
-description: "در این آموزش، مفاهیم پایه Go مانند متغیر، مقدار، نوع داده، ساختار داده و تفاوت آن‌ها را با مثال مرور می‌کنیم."
+description: "در این یادداشت، مفاهیم پایهٔ Go از نوع‌ها و تبدیل داده تا embed، ماژول‌ها، Interface و محدودهٔ متغیرها مرور می‌شوند."
 tags:
   - "Go"
   - "آموزش برنامه‌نویسی"
@@ -66,7 +66,7 @@ type GetOrderInfoBodyResponse struct {
 ```
 
 ---
-## file embeding  
+## قراردادن فایل‌ها در برنامه با embed
 
 ### embed.FS
 
@@ -195,7 +195,7 @@ gg2 := struct{}{}
 
 ---
 
-## GoPATH و GoROOT
+## تفاوت GOPATH و GOROOT
 
 `GoROOT` مسیر نصب زبان Go و ابزارهای داخلی آن است.  
 `GoPATH` مسیر workspace کاربر و محل ذخیره‌ی پکیج‌ها و باینری‌هاست.
@@ -216,7 +216,7 @@ export GOROOT=/usr/local/go
 
 ---
 
-## Go Modules Commands
+## دستورهای Go Modules
 
 + **go install**  
   برای نصب ابزارهای CLI (بدون نیاز به go mod):

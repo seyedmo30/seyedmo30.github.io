@@ -1,7 +1,7 @@
 ---
 title: "آموزش Mutex در Go و رفع Race Condition"
 seoTitle: "آموزش Mutex در Go و رفع Race Condition"
-description: "در این راهنما، روش استفاده از mutex در Go برای محافظت از داده مشترک و جلوگیری از race condition بین goroutineها را می‌خوانید."
+description: "در این راهنما، Mutex و RWMutex در Go، محافظت از دادهٔ مشترک و جلوگیری از Race Condition بین Goroutineها بررسی می‌شوند."
 tags:
   - "Go"
   - "Mutex"
@@ -57,7 +57,7 @@ func main() {
 }
 ```
 
-### mutex example custom
+## نمونهٔ پیاده‌سازی Mutex
 
 اگه بخوایم خودمون یه میوتکس ساده بسازیم این شکلیه ، در حقیقت ساز و کار میتکس به صورت زیر هست :
 
@@ -79,7 +79,7 @@ func (m *SimpleMutex) Unlock() {
 	<-m.lock // آزاد کردن قفل
 }
 ```
-## RWMutex
+## تفاوت Mutex و RWMutex
 
 زمانی که خواندن یک متغیر نیازی به قفل کردن کامل ندارد، می‌توان از `sync.RWMutex` استفاده کرد.  
 در این حالت چند گوروتین می‌توانند همزمان داده را بخوانند، ولی در هنگام نوشتن، تنها یک گوروتین اجازه دارد وارد بخش بحرانی شود.

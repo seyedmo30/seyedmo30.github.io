@@ -1,7 +1,7 @@
 ---
 title: "آموزش String، Byte و Buffer در Go"
 seoTitle: "آموزش String، Byte و Buffer در Go"
-description: "در این یادداشت، تفاوت string و byte slice و روش کار با buffer، reader و writer در زبان Go مرور می‌شود."
+description: "در این مقاله، خواندن و نوشتن فایل، پیاده‌سازی Reader و Writer، Stream و Pipe و پردازش HTTP در Go بررسی می‌شوند."
 tags:
   - "Go"
   - "String"
@@ -71,7 +71,7 @@ fmt.Fprintf(f, "@@@@")
 
 # Common Usage of Writer/Reader
 
-## File I/O
+## خواندن و نوشتن فایل در Go
 
 file, _ := os.Create("example.txt")
 defer file.Close()
@@ -86,7 +86,7 @@ fmt.Println("Read", n, "bytes:", string(buf[:n]))
 
 ---
 
-## Custom Implementation
+## پیاده‌سازی Reader و Writer سفارشی
 
 type CustomWriter struct{}
 
@@ -101,7 +101,7 @@ func main() {
 
 ---
 
-## Streams and Pipes
+## کار با Stream و Pipe
 
 srcFile, _ := os.Open("source.txt")
 defer srcFile.Close()
@@ -113,7 +113,7 @@ io.Copy(dstFile, srcFile)
 
 ---
 
-## HTTP Requests
+## پردازش درخواست HTTP
 
 resp, _ := http.Get("http://example.com")
 defer resp.Body.Close()

@@ -1,7 +1,7 @@
 ---
 title: "آموزش Postman و مدیریت API Collection"
 seoTitle: "آموزش Postman و مدیریت API Collection"
-description: "در این راهنما، روش ساخت collection در Postman برای سازمان‌دهی endpointها و آزمایش درخواست‌های API را می‌آموزید."
+description: "در این راهنما، ساخت و مدیریت API Collection در Postman همراه با یک نمونهٔ درخواست بررسی می‌شود."
 tags:
   - "Postman"
   - "API"
@@ -52,7 +52,7 @@ pm.collectionVariables.set("traceId",traceID)
 
 
 
-### EXAMPLE
+## نمونهٔ استفاده از Postman
 
 کد زیر رو می توان با فرمت جیسون ایمپورت کرد
 

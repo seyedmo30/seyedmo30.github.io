@@ -1,7 +1,7 @@
 ---
 title: "سوالات مصاحبه Kafka و مفاهیم کاربردی کافکا"
 seoTitle: "سوالات مصاحبه Kafka و مفاهیم کاربردی کافکا"
-description: "در این یادداشت، نکته‌های پرتکرار مصاحبه Kafka درباره replication، offset، acknowledgment و نگهداری پیام مرور می‌شوند."
+description: "در این راهنما، ماندگاری پیام، تضمین تحویل و Delivery Semantics در Kafka، مقایسه با RabbitMQ و اجرای Docker مرور می‌شوند."
 tags:
   - "Kafka"
   - "مصاحبه"
@@ -11,7 +11,7 @@ tags:
 
 به دلیل اینکه شاید سریع بخوایم برای مصاحبه آماده شیم ، این اول اودم که حتما برای مصاحبه خونده شه
 
-## چجوری اطمینان کنیم که پیام هامون از کاکا پاک نمی شن ؟
+## ماندگاری پیام‌ها در Kafka
 
 
 + replication
@@ -37,7 +37,7 @@ tags:
 
 
 
-## راه های تضمین ارسال پیام
+## تضمین تحویل پیام در Kafka
 
 ### Delivery semantics
 
@@ -130,7 +130,7 @@ commit offset باید داخل همون transaction با write باشه (با K
 data pipelines - distributed event store -  Kafka is not a traditional message queue -  Kafka is a distributed messaging system -  RabbitMQ is a message broker, while Kafka is a distributed streaming platform. One of the primary differences between the two is that Kafka is pull-based, while RabbitMQ is push-based -Kafka offers much higher performance than message brokers like RabbitMQ - bus using a pub-sub model of stream-processing
 
 
-### kafka vs rabbit
+### مقایسهٔ Kafka و RabbitMQ
 
 RabbitMQ cannot replay events ربیت زمانی می تواند مفید باشد که برای پخش مجدد پیام ها در یک موضوع به این ویژگی نیاز ندارید
 RabbitMQ برای برنامه هایی که معماری برنامه ناشناخته است بهتر است و با بیان مشکل و راه حل توسعه و تکامل می یابد. RabbitMQ در این شرایط در مقایسه با کافکا بسیار انعطاف پذیرتر و آسان تر است. اما زمانی که برنامه بالغ شد و نیاز به مقیاس‌پذیری، توان عملیاتی زیاد، قابلیت اطمینان، استحکام و قابلیت پخش مجدد پیام‌ها وجود داشت، RabbitMQ تبدیل به یک گلوگاه می‌شود و بهتر است به کافکا بروید.
@@ -148,7 +148,7 @@ Publish-subscribe message system :
 در این سیستم پیام ها بر اساس topic یا موضوعات هستند، برخلاف point-to-point system زمانی که مصرف کنندگان از پیام ها استفاده می کنند پیام ها باقی می مانند پیام ها در یک یا چند topic هستند و مصرف کنندگان به همه ی پیام هایی که به topicهای مختلف است دسترسی دارند
 
 
-## خلاصه 
+## جمع‌بندی مفاهیم Kafka
 
 اگر نیاز داریدپیام بعد استفاده حذف شود ، می توان از rabbit استفاده کرد ، ولی اگر پیام در یک بازه ی زمانی بماند ، از کافکا استفاده کنید ولی در کل کافکا بهتر است
 
@@ -434,7 +434,7 @@ reset groupID
         sudo apt-get install build-essential
 
 
-### docker file
+### ساخت Dockerfile
 
 خیلی ساده با یه پارتیشن
 
@@ -489,7 +489,7 @@ services:
 
 
 
-### docker compose
+### اجرای Kafka با Docker Compose
 
 یه لوکال کوچولو با ریسورس کم
 

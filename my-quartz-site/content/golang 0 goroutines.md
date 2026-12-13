@@ -1,7 +1,7 @@
 ---
 title: "گوروتین‌ها و هم‌زمانی در زبان Go"
 seoTitle: "آموزش Goroutine در Go؛ هم‌زمانی، Channel و Scheduler"
-description: "در این مقاله با مفهوم گوروتین (Goroutine) در زبان Go، هم‌زمانی و موازی‌سازی، مدل زمان‌بندی M:N و M-P-G، کانال‌ها (Channel) و سازوکارهای جلوگیری از بن‌بست آشنا می‌شوید."
+description: "در این مقاله، زمان‌بندی و وضعیت‌های Goroutine، Preemption، Work Stealing و انواع Channel در Go بررسی می‌شوند."
 tags:
   - Go
   - Goroutine
@@ -134,7 +134,7 @@ P2 -> M2
 
 ---
 
-## Goroutine States
+## وضعیت‌های Goroutine
 
 حالت‌های مختلف گوروتین:
 - وضعیت آماده‌ی اجرا (**Runnable**)
@@ -275,7 +275,7 @@ channels underneath
 
 ---
 
-## انواع Channelها
+## انواع Channel در Go
 
 ### Unbuffered Channel
 

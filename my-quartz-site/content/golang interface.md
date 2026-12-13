@@ -1,7 +1,7 @@
 ---
 title: "آموزش Interface در Go و پیاده‌سازی آن"
 seoTitle: "آموزش Interface در Go و پیاده‌سازی آن"
-description: "در این راهنما، مفهوم interface در Go و روش پیاده‌سازی implicit آن توسط structها و متدها را می‌آموزید."
+description: "در این راهنما، مبانی Interface در Go، قرار دادن Interface در Struct و روش ارسال و بازگرداندن آن در تابع بررسی می‌شود."
 tags:
   - "Go"
   - "Interface"
@@ -9,7 +9,7 @@ tags:
 ---
 # Interfaces in Go
 
-### Interface Basics
+## مبانی Interface در Go
 وقتی گفته می‌شود یک struct یک interface را ستیسفای می‌کند، یعنی تمام متدهای آن اینترفیس را ایمپلمنت کرده است.
 
 ```go
@@ -53,7 +53,7 @@ type DataStore interface {
 ```
 کلاینت باید با توجه به سیگنیچرهای اینترفیس آن را پیاده‌سازی کند.
 
-### Fun Tip
+### نکتهٔ کاربردی Interface
 به جای تعریف فانکشن‌های مستقل برای یک struct، بهتر است آن‌ها را روی receiver struct تعریف کنیم:
 
 ```go

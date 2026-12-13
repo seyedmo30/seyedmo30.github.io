@@ -1,7 +1,7 @@
 ---
 title: "تفاوت معماری Microservices و SOA"
-seoTitle: "تفاوت معماری Microservices و SOA"
-description: "در این یادداشت، تفاوت معماری Microservices و SOA، ارتباط سرویس‌ها و نقش Enterprise Service Bus را بررسی می‌کنیم."
+seoTitle: "مقایسهٔ SOA و Microservices و لایه‌های Clean Architecture"
+description: "در این مقاله، تفاوت SOA و Microservices، معماری N-tier و Onion، نقش Use Case و Repository و ساختار Clean Architecture بررسی می‌شود."
 tags:
   - "معماری نرم‌افزار"
   - "Microservices"
@@ -19,7 +19,7 @@ tags:
 +  Service-Oriented Architecture (SOA)
 +  client server arch
 
-### diff SOA vs microservice
+## تفاوت SOA و Microservices
 
 
 + communication
@@ -37,12 +37,12 @@ tags:
 | **انعطاف‌پذیری**              | بالا، اما نیازمند پیچیدگی بیشتر در DevOps و مانیتورینگ.  | ساده‌تر از نظر عملیاتی ولی انعطاف کمتر دارد.                                |
 
 
-### diff n-tier vs onion
+## تفاوت معماری N-tier و Onion
 
 توی پیاز تست نویسی راحت تره چون مرکز دامین هست اما توی n-tier  مرکز دیتابیس هست و وابستگی به دیتابیس خیلی بالاست
 
 
-### usecase
+### نقش Use Case
 
 اگر بخواهیم کد رو بخش بندی کنیم ، به قسمتی از کد می گیم که فقط لاجیک بیزینسی در اون است 
 
@@ -56,11 +56,11 @@ tags:
 
 همچنین نباید بخشی از منطق در آداپتور باشه بخشی در کنترلر ، منطق سراسر در یوزکیس هست
 
-### controller
+### نقش Controller
 
 
 
-### interface
+### نقش Interface
 
 بهترین نام گذاری فوادر برای این  پروتوکل یا کانترکت است
 ```
@@ -68,7 +68,7 @@ contracts
 protocol
 ```
 
-### repository pattern
+### الگوی Repository
 
 یه design pattern هست که می گه کوییری باید از لاجیک جدا بشه و تمامی کوییری ها -crud - باید در یه لایه باشد و در لایه لاجیک تنها اونها کال بشن و با خواندن یوز کیس ، مشخص نباشه نوع دیتابیس یا متن کوییری ها .
 
@@ -76,7 +76,7 @@ protocol
 
 بهتره که اینترقیس این لایه از dto  های یوزکیس و یا entity  استفاده کنه ، و نه dto  مدل ها
 
-### Clean Architecture Directory/Layers 
+## لایه‌ها و ساختار پوشه‌ها در Clean Architecture
 
 **Entities**: Represent the core business objects.
 
@@ -99,7 +99,7 @@ protocol
 
 
 
-### **metadata**
+### فراداده در معماری نرم‌افزار
 
 اطلاعاتی مانند message IDs, timestamps, message routing information, correlation IDs دارد و طبیعتن جزو داده هایی برایusecase  نیستن ولی این داده ها برا موارد زیر نیاز است :
 
@@ -129,7 +129,7 @@ protocol
 
 
 
-### scope architecture - building blocks
+### دامنهٔ معماری و اجزای سازنده
 
 **namespace**
 

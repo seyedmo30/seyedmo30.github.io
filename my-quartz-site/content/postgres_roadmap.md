@@ -1,7 +1,7 @@
 ---
 title: "نقشه راه یادگیری PostgreSQL و پایگاه‌داده"
 seoTitle: "نقشه راه یادگیری PostgreSQL و پایگاه‌داده"
-description: "در این نقشه راه، مفاهیم پایگاه‌داده، SQL و PostgreSQL از مبانی ذخیره‌سازی تا موضوعات پیشرفته مرور می‌شوند."
+description: "در این نقشهٔ راه، تراکنش‌ها، ایزولیشن، MVCC، پردازش Query و ابزارهای VACUUM و EXPLAIN در PostgreSQL مرور می‌شوند."
 tags:
   - "PostgreSQL"
   - "آموزش پایگاه‌داده"
@@ -52,7 +52,7 @@ casandra
 
 مثل neo4j
 
-##  Transactions
+## تراکنش‌ها در PostgreSQL
 
 
 ### اسید
@@ -194,7 +194,7 @@ COMMIT;
 در حقیقت این کارای اصلی  crud رو انجام میده 
 
 
-## VACUUM مطالعه شود analize . Explain
+## نگهداری و تحلیل Query با VACUUM و EXPLAIN
 
 
 ### Psql

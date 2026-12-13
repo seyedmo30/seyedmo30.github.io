@@ -1,13 +1,13 @@
 ---
 title: "آموزش Redis و روش‌های کاربردی Cache"
 seoTitle: "آموزش Redis و روش‌های کاربردی Cache"
-description: "در این راهنما، روش‌های استفاده از Redis برای شمارنده‌ها، ذخیره موقت داده و بهبود عملکرد سرویس‌ها را مرور می‌کنیم."
+description: "در این راهنما، دستورهای Redis، الگوهای Cache-Aside و Singleflight، جلوگیری از Cache Stampede و نام‌گذاری کلیدها بررسی می‌شوند."
 tags:
   - "Redis"
   - "Cache"
   - "Backend"
 ---
-## redis methods
+## دستورهای Redis برای مدیریت Cache
 
 ### INCR
 
@@ -45,7 +45,7 @@ m, _ := rdb.HGetAll(ctx, "user:123").Result() // map[string]string
 ```
 
 
-## termonology
+## الگوها و اصطلاحات Cache
 
 ### Cache-Aside
 
@@ -72,7 +72,7 @@ m, _ := rdb.HGetAll(ctx, "user:123").Result() // map[string]string
 
 
 
-### cache stampede
+### جلوگیری از Cache Stampede
 
 فرض کنید همزمان چندین درخواست به کش می رود و کلید مشخصی میخوان و کش در اون لحظه نداره یا واقعا نداره و یا منقضی شده، سپس درخواست ها به سمت منبع اصلی میره در حالی که درخواست ها تکراری هستند 
 
@@ -80,7 +80,7 @@ m, _ := rdb.HGetAll(ctx, "user:123").Result() // map[string]string
 + lock/promise in Redis
 + Cache warming / proactive refresh
 
-### singleflight
+### کنترل درخواست‌های تکراری با Singleflight
 
 **ابزار اینترنال گولنگ برای جلوگیری از کش استمپد**
 
@@ -127,7 +127,7 @@ m, _ := rdb.HGetAll(ctx, "user:123").Result() // map[string]string
 
 
 
-### Key naming
+### نام‌گذاری کلیدهای Cache
 
 بهترین نام گذاری
 

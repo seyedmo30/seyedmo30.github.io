@@ -1,18 +1,18 @@
 ---
 title: "آموزش MinIO و ذخیره‌سازی Object Storage"
 seoTitle: "آموزش MinIO و ذخیره‌سازی Object Storage"
-description: "در این راهنما، مفاهیم bucket و object در MinIO و روش استفاده از ذخیره‌سازی سازگار با S3 را مرور می‌کنیم."
+description: "در این راهنما، مفهوم Bucket و Object در MinIO و روش‌های کار با ذخیره‌سازی سازگار با S3 مرور می‌شوند."
 tags:
   - "MinIO"
   - "Object Storage"
   - "S3"
 ---
 یه ابزار خوب برای استوریج دیتا
-### concepts
+## مفاهیم Bucket و Object در MinIO
 + Bucket - شبیه با فولدر است و برای دسته بندی فایل ها  است
 + Object - هر فایل در این ابزار ، یک آبجکت است
 
-### methods
+## روش‌های کار با MinIO
 + GetObject - می توان بدون اینکه فایل در دایرکتوری یا فولدر تمپ ، ریخته شود ، به برنامه داده شود
 + FGetObject - آدرس دایرکتوری را میگیرد و در آن جا فایل را میریزد
 + FGetObject - داده ی باینری را گرفته و ذخیره می کند .

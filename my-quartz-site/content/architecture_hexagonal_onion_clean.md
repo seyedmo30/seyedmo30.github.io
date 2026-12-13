@@ -1,7 +1,7 @@
 ---
 title: "آموزش معماری Clean، Hexagonal و Onion"
 seoTitle: "آموزش معماری Clean، Hexagonal و Onion"
-description: "در این راهنما، ارتباط معماری Clean، Hexagonal و Onion و نقش لایه‌ها و وابستگی‌ها در طراحی نرم‌افزار را می‌خوانید."
+description: "در این راهنما، معماری‌های Hexagonal، Onion و Clean و نقش لایه‌ها، وابستگی‌ها و Worker بررسی می‌شوند."
 tags:
   - "معماری نرم‌افزار"
   - "Clean Architecture"
@@ -9,7 +9,7 @@ tags:
 # common architecture
 
 
-### hexagonal
+## معماری Hexagonal
 
 یکی از معماری هایی که آنکل باب با استفاده از این ، معماری کلین رو پیشنهاد می کنه
 
@@ -50,11 +50,11 @@ tags:
 https://medium.com/@matiasvarela/hexagonal-architecture-in-go-cfd4e436faa3
 
 
-### onion arch
+## معماری Onion
 
 این معماری تمرکزش بیشتر روی لایه لایه بندی برنامست و این که هر لایه به لایه درونی وابسته باشد و لایه درونی بی نیاز و ومستقل از لایه بیرونی باشه
 
-### clean arch
+## معماری Clean
 
 و اما این معماری ترکیبی از 2 معماری بالاست
 

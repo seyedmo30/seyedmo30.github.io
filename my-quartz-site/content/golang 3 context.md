@@ -1,7 +1,7 @@
 ---
 title: "آموزش Context در Go برای لغو و مدیریت درخواست"
 seoTitle: "آموزش Context در Go برای لغو و مدیریت درخواست"
-description: "در این راهنما، کاربرد context در Go برای لغو درخواست‌ها، انتقال deadline و آزادسازی منابع در سرویس‌های هم‌زمان را می‌آموزید."
+description: "در این راهنما، کاربرد Context در مدیریت Goroutine، Timeout و خاموش‌سازی سرویس و انواع WithCancel، WithDeadline و WithValue مرور می‌شوند."
 tags:
   - "Go"
   - "Context"
@@ -14,9 +14,9 @@ tags:
 
 ---
 
-## Common Usages
+## کاربردهای رایج Context
 
-### Managing Goroutines
+### مدیریت Goroutineها
 
 زمانی که یک حلقه‌ی بی‌نهایت باید به شکل graceful خاتمه یابد یا فرمان deadline یا cancel برسد، از context برای کنترل گوروتین‌ها استفاده می‌شود.
 
@@ -36,7 +36,7 @@ func longRunningTask(ctx context.Context) {
 
 ---
 
-### Timeouts
+### مدیریت Timeout
 
 در بخش‌هایی از برنامه مانند database یا network که احتمال تأخیر در پاسخ وجود دارد، می‌توان با context و timeout از قفل شدن برنامه جلوگیری کرد:
 
@@ -62,7 +62,7 @@ func timeoutExample() {
 
 ---
 
-### Graceful Shutdown
+### خاموش‌سازی تدریجی سرویس
 
 زمانی که برنامه باید به صورت طبیعی خاموش شود، بهتر است به تمام فانکشن‌هایی که در حال اجرا هستند اطلاع دهیم تا با کمترین خسارت متوقف شوند.  
 

@@ -1,7 +1,7 @@
 ---
 title: "آموزش Struct Embedding در Go؛ جایگزین وراثت"
 seoTitle: "آموزش Struct Embedding در Go؛ جایگزین وراثت"
-description: "در این راهنما، تفاوت وراثت با struct embedding در Go و روش ترکیب رفتارها بدون inheritance کلاس‌ها را می‌خوانید."
+description: "در این راهنما، Embedding، چندریختی، Encapsulation، Generics و انتخاب Field یا Embedding در Go مرور می‌شوند."
 tags:
   - "Go"
   - "OOP"
@@ -176,7 +176,7 @@ func main() {
 }
 ```
 
-## حالا کی از embed استفاده کنیم و کیا از field
+## انتخاب Embedding یا Field در Go
 
 + وقتی تنها از فیلد های سک استراکت می خوایم استفاده کنیم باید از field استفاده کنیم
 
@@ -184,7 +184,7 @@ func main() {
 
 + در مجموع امبدینگ  انکپسولیشن و اینترنال متد رو از بین میبره
 
-## سوال is-a و has-a چی‌ان؟
+## تفاوت رابطه‌های Is-a و Has-a
 
 + is-a:
 

@@ -1,7 +1,7 @@
 ---
 title: "راهنمای نصب ابزار توسعه و میانبرهای VS Code"
 seoTitle: "راهنمای نصب ابزار توسعه و میانبرهای VS Code"
-description: "در این یادداشت، ابزارهای پایه توسعه، تنظیمات سیستم‌عامل و میانبرهای کاربردی VS Code گردآوری شده‌اند."
+description: "در این یادداشت، میانبرها و عیب‌یابی محیط توسعه، پیکربندی Zsh و Tmux و نکته‌های GitLab و Ubuntu مرور می‌شوند."
 tags:
   - "VS Code"
   - "ابزار توسعه"
@@ -51,7 +51,7 @@ AMiner.codegeex  - اتو کامپلیت چینی
 finntenzor.change-case   -   برای تغییر pascal case to camel case  باید ابتدا پکیج زیر رو نصب کنید
 
 
-## keymap shortcuts
+## میانبرهای محیط توسعه
 
 + go to definition (ctrl + shit + click)
 
@@ -85,7 +85,7 @@ finntenzor.change-case   -   برای تغییر pascal case to camel case  با
 
  کولپس  و اکسپند تمام صفحه
 
-## debug
+## ابزارهای عیب‌یابی محیط توسعه
 
 برای debug توی main.go 
 #### ...... project/.vscode/launch.json 

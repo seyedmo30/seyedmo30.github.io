@@ -1,7 +1,7 @@
 ---
 title: "آموزش Query و جست‌وجو در Elasticsearch"
 seoTitle: "آموزش Query و جست‌وجو در Elasticsearch"
-description: "در این یادداشت، queryهای Elasticsearch برای شمارش و بازیابی documentهای index را بررسی می‌کنیم."
+description: "در این راهنما، Mapping، تفاوت Text و Keyword، درج و به‌روزرسانی گروهی و بازیابی چند سند در Elasticsearch مرور می‌شوند."
 tags:
   - "Elasticsearch"
   - "جست‌وجو"
@@ -39,10 +39,10 @@ http://192.168.13.196:9200/exploit/_search/?size=1000&pretty=true
 
 http://localhost:9200/_cat/indices?v=true
 
-### idioms 
+## اصطلاحات Elasticsearch
 term - اگر مقادیر فیلد ها در الستیک را بهقسمت های کوچک بشکنیم و برای هر کدام ایندکس بگذاریم ، به هر یونیت یا قسمت از مقدار یک ترم گفته می شود ، مثلا یک فیلد با تایپ text به چندین ترم کوچک می شکند و هر کدام ایندکس گذاری می شود و یک فیلد با تایپ keyword ، کلش یک term است
 
-### mapping
+## تعریف Mapping
 
 توجه خیلی مهم : 
 
@@ -110,7 +110,7 @@ PUT /your_index
 
 
 ```
-### text vs keyword
+### تفاوت Text و Keyword
 اگر بخواهیم یک فیلد استرینگ را آنالیز کرده و فول تکست سرچ کنیم باید فیلد را text بزاریم ، برای متن ها و دیسکریپشن و ...
 
 اما اگر استرینگ یک کلید هست و نیاز به aggs یا exact matching هست برای فیلتر یا مرتب کردن ، باید از keyword استفاده کنیم . توجه کنیم کل keyword یک term  هست و آنالیز یا شکسته نمی شود مانند ID , tag , lable , username 
@@ -136,7 +136,7 @@ PUT /your_index
         "index": false
       }
       
-### bulk create
+## درج گروهی سندها
     
     POST /_bulk
     { "create": {"_id": "7", "_index": "index1"} }
@@ -144,14 +144,14 @@ PUT /your_index
     { "create": {"_index": "index1"} }
     { "my_field": "foo2" } 
     
-### bulk update
+## به‌روزرسانی گروهی سندها
     POST _bulk
     { "update" : {"_id" : "1", "_index" : "index1", "retry_on_conflict" : 3} }
     { "doc" : {"field" : "value"} }
     { "update" : { "_id" : "0", "_index" : "index1", "retry_on_conflict" : 3} }
     { "script" : { "source": "ctx._source.counter += params.param1", "lang" : "painless", "params" : {"param1" : 1}}, "upsert" : {"counter" : 1}}
 
-### update without id
+### به‌روزرسانی بدون شناسه
 در این صورت چون ایدی برای آپدیت مهم نیست باید کوییری بزنیم و سپس فیلد مورد نظر را آپدیت کنیم
 
     POST feeds/_update_by_query
@@ -169,7 +169,7 @@ PUT /your_index
 
 
     
-### mget - multi get
+### بازیابی چند سند با mget
 یکی از روش ها برای گرفتن داکیومنت ها با استفاده از ID ، این روش زمانی استفاده می شود که ما شناسه داکیومنت ها را داشته باشیم .
 
 اگر بخوایم مشخص کنیم چه فیلد هایی می خواییم و چه فیلد هایی نمی خواییم :

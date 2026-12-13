@@ -1,7 +1,7 @@
 ---
 title: "آموزش حل Rebase Conflict در Git"
 seoTitle: "آموزش حل Rebase Conflict در Git"
-description: "در این راهنما، مراحل حل conflict هنگام rebase در Git و حفظ تاریخچه commitها را قدم‌به‌قدم مرور می‌کنیم."
+description: "در این راهنما، تفاوت Merge و Rebase، حل تعارض، قرارداد Commit، Git Flow و نکته‌های SSH و Cherry-pick مرور می‌شوند."
 tags:
   - "Git"
   - "مصاحبه برنامه‌نویسی"
@@ -53,7 +53,7 @@ git rebase -i HEAD~15
     
     git rebase -i master
 
-## rebase conflict step by step 
+## حل تعارض Rebase گام‌به‌گام
 
 اول بهتره اسکواش کنیم
 
@@ -97,7 +97,7 @@ git push origin feature --force
 ```
 باید اوکی شده باشه
 
-## rebase tips
+## نکته‌های Rebase
 
 + Detached HEAD
 
@@ -278,7 +278,7 @@ git submodule add -b feature github.com/seyedmo30/salam.git folder
 مثل ساب ماژول هست  ، من استفاده کردم و توی یه دایرکتوری ، ازش استفاده کردم ، مشکلش اینه که کمی سخته باهاش کار کردن ، همچنین باید یه ریموت جدید بسازیم و برای پول و پوش کردنش باید دستورات اضافی استفاده کنیم
 
 
-## conventional
+## قرارداد نام‌گذاری Commit و Branch
 
 ### branch
 بهتره نام های برنچ اینجوری باشه
@@ -309,7 +309,7 @@ right click  > git > show history
 `git checkout -b feat/append_repository  c4aa7947701f7fa6d60380fef9da7dcb7a497b4c`
 
 
-## git flow
+## جریان کاری Git Flow
 
 یه متدولوژی هست برای گیت که به صورت پیش فرض همه چیز رو به صورت یک سری از قوانین تعریف می کنه میگه بهتره چند تا برنچ ثابت داشته باشیم برای هر  ریپازیتوری
 
@@ -324,7 +324,7 @@ right click  > git > show history
 
 و جمله ی پایانی ، تا زمانی که همه چی از جمله سرویس های  upstream  و دپندنسی ها اوکی باشه ، بعد با احتیاط باید روی `dev`  مرج کنیم
 
-## tips
+## نکته‌های تکمیلی Git
 
 ##### GitLens Show Line History
 

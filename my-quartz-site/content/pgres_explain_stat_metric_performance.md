@@ -1,7 +1,7 @@
 ---
 title: "آموزش pgbench و بررسی Performance در PostgreSQL"
 seoTitle: "آموزش pgbench و بررسی Performance در PostgreSQL"
-description: "در این راهنما، کاربرد pgbench برای ساخت داده آزمایشی و سنجش عملکرد queryها و پایگاه‌داده PostgreSQL را می‌آموزید."
+description: "در این راهنما، ساخت دادهٔ آزمایشی با pgbench و بررسی عملکرد با pg_stat_database و pg_stat_statements توضیح داده می‌شود."
 tags:
   - "PostgreSQL"
   - "pgbench"
@@ -12,7 +12,7 @@ tags:
 یکی از ابزار های خوب برای seed - dummy data - و نمایش تعداد و سرعت همین ابزار هست
 
 
-### insert
+## ساخت دادهٔ آزمایشی با pgbench
 
 بعد از طراحی دیتابیس می تونیم با استفاده از ai دیتای رندوم بسازیم و با یه دیتابیس پر دیتا ، اون رو آنالیز کنیم و بهبود بدیم
 
@@ -122,7 +122,7 @@ VALUES
 
 # pg_stats
 
-###  pg_stat_database
+## آمار پایگاه‌داده با pg_stat_database
 
 اطلاعات جنریک دیتابیس ها رو میده 
 
@@ -139,7 +139,7 @@ WHERE blks_hit + blks_read > 0;
 ```
 
 
-### pg_stat_statements
+## تحلیل Query با pg_stat_statements
 
 آمار کوییری هایی که زدیم رو میگه ، مثلا بیشتری کوییری های اینسرت یا سلکت و یا ...
 

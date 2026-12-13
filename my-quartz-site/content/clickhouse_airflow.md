@@ -1,7 +1,7 @@
 ---
 title: "آموزش Apache Airflow و اجرای Pipeline در ClickHouse"
 seoTitle: "آموزش Apache Airflow و اجرای Pipeline در ClickHouse"
-description: "در این راهنما، کاربرد Apache Airflow برای ساخت، زمان‌بندی و مدیریت pipelineهای داده و سرویس‌ها را می‌خوانید."
+description: "در این راهنما، تعریف DAG و اجرای Docker و Postgres Operator در Airflow و نکته‌های ClickHouse مرور می‌شوند."
 tags:
   - "Apache Airflow"
   - "ClickHouse"
@@ -27,7 +27,7 @@ tags:
     image: apache/airflow:2.5.3
 
 
-### DAG 
+## تعریف DAG در Airflow
 + schedule_interval زمان بندی اجرای تسک است و با datedelta - crontab می شه تنظیم کنیم
 
 + start_date تاریخ شروع تسک
@@ -35,7 +35,7 @@ tags:
 ترتیب اجام تسک ها را می تونیم با << نمایش بدیم
 
 
-### docker operator
+### اجرای Docker Operator
 
 یکی از مهم ترین اپراتور ها برای اجرای تسک است
 
@@ -56,7 +56,7 @@ tags:
 + network_mode - توجه شود در صورتی که بخوهایم از شبکه ی داکر کامپوز استفاده کنیم ، ابتدا باید لیست نتورک های داکر را گرفت ، سپس اونی که  شبیه به اسم دایرکتوری است را  بزاریم
 
 
-### postgres operator
+### اجرای Postgres Operator
 
 ابتدا باید یک کانکشن ساخت :  در صفحه وب سرور - در منوی ادمین - در بخش کانکشن 
 
@@ -85,7 +85,7 @@ tags:
 در صورتی که بخواهیم aggrigation یه ستون رو بگیریم و یا داده هامون رو تو بازه های زمانی پارتیشن کنیم و قدیمی ها رو تنها یه خلاصه بگیریم و بزاریم کنار 
 
 
-### tips
+## نکته‌های ClickHouse
 
 #### raw events (pre-agg)
 

@@ -1,14 +1,14 @@
 ---
 title: "آموزش Logical Replication در PostgreSQL"
 seoTitle: "آموزش Logical Replication در PostgreSQL"
-description: "در این یادداشت، پیکربندی logical replication در PostgreSQL، انتقال تغییرات و نکته‌های حفظ سازگاری داده مرور می‌شوند."
+description: "در این راهنما، نقش WAL، مدیریت Replication Slot و پیکربندی Publication و Subscription در PostgreSQL توضیح داده می‌شود."
 tags:
   - "PostgreSQL"
   - "Replication"
   - "Database"
 ---
 
-### wal
+## نقش WAL در Replication
 
 
 ####  WAL physical (فیزیکی)
@@ -31,7 +31,7 @@ tags:
 
 
 
-### slot
+## مدیریت Replication Slot
 
 یک نگهدارنده در primary است که تضمین می‌کند WAL تا وقتی یک مصرف‌کننده (standby یا logical decoder) آن را نخوانده، از بین نرود.
 

@@ -1,13 +1,13 @@
 ---
 title: "آموزش gRPC و WebSocket در Go"
 seoTitle: "آموزش gRPC و WebSocket در Go"
-description: "در این راهنما، نکته‌های پیاده‌سازی APIهای gRPC و ارتباط WebSocket با زبان Go و ابزارهای protobuf را می‌خوانید."
+description: "در این یادداشت، ارتباط با gRPC و WebSocket و نکته‌های ایمنی هم‌زمانی اتصال در Go مرور می‌شوند."
 tags:
   - "Go"
   - "gRPC"
   - "WebSocket"
 ---
-###  tips
+## نکته‌های gRPC و WebSocket
 
 + این نسخه ای هست که اینجا استفاده میشه:
 
@@ -46,6 +46,6 @@ protoc --go_out=. --go_opt=paths=source_relative proto/PublicLimitDepthsV3Api.pr
 
 # websocket
 
-### Thread Safety for the Connection
+### ایمنی هم‌زمانی اتصال WebSocket
 
 Thread Safety for the Connection: The websocket.Conn from the Gorilla WebSocket library is not fully thread-safe

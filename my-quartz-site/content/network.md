@@ -1,7 +1,7 @@
 ---
 title: "آموزش مفاهیم شبکه و NAT برای توسعه‌دهنده‌ها"
 seoTitle: "آموزش مفاهیم شبکه و NAT برای توسعه‌دهنده‌ها"
-description: "در این راهنما، مفاهیم IP خصوصی و عمومی، اتصال اینترنت و Network Address Translation یا NAT را مرور می‌کنیم."
+description: "در این راهنما، NAT، DNS over HTTPS، Proxy، تفاوت URL و URI و مفاهیم TLS و WebSocket مرور می‌شوند."
 tags:
   - "شبکه"
   - "NAT"
@@ -11,7 +11,7 @@ tags:
 # NETWORK
 
 ![alt text](images/network.png)
-## nat
+## ترجمهٔ آدرس شبکه یا NAT
 
 
 لپ تاپ ما یه آی پی داره که توی روتر فقط معنی داره مثل 192.168.1.100 ولی وقتی درخواست می خواد به به اینترنت وصل شه باید Network address translation اتفاق بیفته یعنی پابلیک آی پی که  - isp - مخابرات به ما داده درخواست بکنه ، پاسخ که اومد با nat  دوباره به کامپیوتر داده بشه ، در حقیقت با nat میشه درخواست به بیرون داده یا پاسخ رو گرفت
@@ -28,7 +28,7 @@ tags:
  + ترافیک ورودی به پورت 80 را به پورت 8000 هدایت کن
  iptables -t nat -A PREROUTING -i eth0 -p tcp --dport 80 -j REDIRECT --to-ports 8000
 
-### dns over https (doh)
+### رمزنگاری درخواست DNS با DoH
 
 چون udp  دیکیریپت و انکریپت نمیشه ، می تونیم بعضی از درخواست ها رو با یه dns  خاص بندازیم تا رمزنگاری بکنه
 
@@ -107,7 +107,7 @@ user  ------> internet --------> proxy -------> server
 توی این لایه تنها بحث تبدیل ولتاژ منفی و مثبت به 0 و 1 هست
 
 
-### url vs uri
+### تفاوت URL و URI
 
 + **URI (Uniform Resource Identifier)**
 
@@ -123,7 +123,7 @@ user  ------> internet --------> proxy -------> server
 
 
 
-### Netwotk vs ipc
+### تفاوت ارتباط شبکه‌ای و IPC
 
 + **network**
 
@@ -235,7 +235,7 @@ Pipes :
 
 توجه شود socket در شبکه به معنی IP + PORT هست و با وب سوکت فرق دارد
 
-### set proxy
+### تنظیم Proxy
 
 نشون میده که با پروکسی درخواست ها فرق می کنه
 

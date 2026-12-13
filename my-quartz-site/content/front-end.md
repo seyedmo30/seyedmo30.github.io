@@ -1,7 +1,7 @@
 ---
 title: "آموزش انتشار Frontend با GitHub Pages"
 seoTitle: "آموزش انتشار Frontend با GitHub Pages"
-description: "در این یادداشت، روش استفاده از branchهای GitHub برای نگهداری کد و انتشار نسخه buildشده سایت را می‌آموزید."
+description: "در این یادداشت، انتشار Frontend با GitHub Pages و استقرار برنامهٔ Nuxt مرور می‌شود."
 tags:
   - "Frontend"
   - "GitHub Pages"
@@ -9,7 +9,7 @@ tags:
 ---
 # front end
 
-## nuxt
+## انتشار برنامهٔ Nuxt
 
 برای گیت هاب پیج میشه روی یک برنچ کد ها رو گذاشت بالا ، و روی یک برنچ دیگه ، تنها بیلد شده ها رو گذاشت بالا
 

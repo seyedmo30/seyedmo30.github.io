@@ -1,7 +1,7 @@
 ---
 title: "آموزش Escape Analysis در Go و حافظه Stack و Heap"
 seoTitle: "آموزش Escape Analysis در Go و حافظه Stack و Heap"
-description: "در این راهنما، Escape Analysis در Go و تصمیم compiler برای نگهداری داده در stack یا heap را بررسی می‌کنیم."
+description: "در این مقاله، تخصیص حافظه، Escape Analysis، Pointer، Garbage Collection و تفاوت Receiver مقداری و اشاره‌گری بررسی می‌شوند."
 tags:
   - "Go"
   - "Escape Analysis"
@@ -109,7 +109,7 @@ func main() {
 
 ---
 
-## Tips
+## نکته‌های کاربردی Pointer
 
 - **Dereferencing a pointer:** رسیدن از آدرس به مقدار واقعی  
 - **Pointer variables:** اشاره به آدرس  
@@ -233,7 +233,7 @@ fmt.Printf("p3: %+v\n", p3) // Pointer
 
 ---
 
-## Summary
+## جمع‌بندی Pointer و حافظه
 
 - **Escape Analysis:** تعیین محل ذخیره داده (stack vs heap)  
 - **Value vs Reference Types:** کنترل کپی و تغییرات داده  

@@ -1,7 +1,7 @@
 ---
 title: "نکته‌های کاربردی Go و مدیریت فایل‌های Git"
 seoTitle: "نکته‌های کاربردی Go و مدیریت فایل‌های Git"
-description: "در این یادداشت، نکته‌های کوتاه برنامه‌نویسی Go و تنظیم فایل gitignore برای پروژه‌های نرم‌افزاری ثبت شده‌اند."
+description: "در این یادداشت، Git Ignore، دسترسی به مخزن خصوصی Go با SSH، پاک‌کردن Cache ماژول و قرارداد نام‌گذاری Package مرور می‌شوند."
 tags:
   - "Go"
   - "Git"
@@ -13,7 +13,7 @@ tags:
 
 
 
-## git ignore
+## پیکربندی Git Ignore در Go
 
 حتما اینو به سرویسای گولنگی اضافه کنید
 
@@ -27,7 +27,7 @@ tags:
 
 ## private git repository  - 403 - 443  - forbidden
 
-### common
+### روش رایج دسترسی به مخزن خصوصی
 اگر بخواهیم یه پکیبج درون گیت شرکت توسغه بدیم و تنها اونجا استفاده کنیم ، بادی مقدار زیر رو اکسپورت کنیم
 
 یه نمونه آدرسی که درون گروه بک اند است
@@ -50,7 +50,7 @@ nano ~/.gitconfig
         insteadOf = https://git.maani.app/
 ```
 
-### پیشرفته
+### تنظیمات پیشرفتهٔ مخزن خصوصی
 
 یه سری وقتا یه پکیج نصب نمی شه ، شاید بشه با یه سری فلگ نصب کرد
 
@@ -69,7 +69,7 @@ export GOSUMDB=off
 go mod tidy
 ```
 
-### جنگی - ssh
+### دسترسی با SSH
 
 گاهی وقتا که جنگ می شه یا اینترنتا رو میبندن ، شاید این به کار بیاد ولی بعدش دوباره تغییرات رو پاک کنید
 
@@ -127,7 +127,7 @@ chmod 600 ~/.netrc
 main.go:9:2: no required module provides package git.srxx.org/core/depowith/di; to add it:
         go get git.srxx.org/core/depowith/di
 
-## clear cache internal gitlab repo
+## پاک‌کردن Cache وابستگی‌های خصوصی
 
 مشاهده
 
