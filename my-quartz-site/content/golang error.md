@@ -94,6 +94,41 @@ fmt.Println(errors.Is(wrapped, err)) // true
 
 ```
 
+### تعیین سطح لاگ با خطای نگهبان
+
+
+### تعیین سطح لاگ با خطای نگهبان (Sentinel Error) {#sentinel-error-log-level}
+
+وقتی لاگ فقط در لایه بالا ثبت می شود ، لایه پایین نمی تواند سطح لاگ را مشخص کند . اما می تواند یک خطای نگهبان را با `%w` رپ کند تا لایه بالا آن را تشخیص دهد و سطح لاگ را انتخاب کند . با این روش ساختار پروژه تغییر نمی کند .
+
+لایه پایین ، تعریف و برگرداندن خطا :
+
+```go
+var ErrKeysCoolingDown = errors.New("all TronGrid API keys are cooling down")
+
+func getBlock(earliest time.Time) error {
+	return fmt.Errorf("%w until at least %s", ErrKeysCoolingDown, earliest.UTC().Format(time.RFC3339))
+}
+```
+
+لایه سرویس یا بالاتر ، انتخاب سطح لاگ با لاگروس :
+
+```go
+if err := getBlock(earliest); err != nil {
+	level := logrus.ErrorLevel
+	if errors.Is(err, ErrKeysCoolingDown) {
+		level = logrus.InfoLevel
+	}
+	logrus.WithError(err).Log(level, "failed to get block data")
+	return
+}
+```
+
+نکته ها :
+
++ در لایه های میانی هم باید با `%w` رپ کنیم ، اگر از `%v` استفاده شود `errors.Is` دیگر خطا را تشخیص نمی دهد
++ اگر خطا از سرویس دیگری (مثلا با HTTP یا gRPC) بیاید ، باید نوع خطا را با یک کد در پاسخ منتقل کنیم
+
 ### 1402.3.18
 
  به بهترین ارور هندل تو گولنگ  - البته تا اینجای کار - رسیدیم ، به طوری که توی هر لایه - ریپوزیتوری یا درخواست از بانک - همون جا ارور کامل میشه - متن فارسی - استتوس - دیسکریپشن که می تونه یا بادی پاسخ باشه و یا خطای پستگرس باشه - و در نهایت استک که از ران تایم میزاریم توش - و همچنین در موارد استسنا از لایه درونی مانند ریپازیتوری تا یوز کیس اگر خطا این بود که در مخزن یافت نشد - باید در لایه پایانی **overwrite** شه به خطای داخلی 500 رخ داده ، اما استک و دیسکریپشن تغییری نکنه
@@ -109,7 +144,7 @@ fmt.Println(errors.Is(wrapped, err)) // true
 
 متغیر یا فانکشنی اطتفاده شود در حالی که تعریف نشده
 
-+ Multiple-value  in single-value 
++ Multiple-value  in single-value 
 
 اصولا زمانی که خروجی یک فانکشن درون یک متغییر ریخته شود و تعداد خروجی های فانکشن بیش از ظرفیت متغیر باشد
 
@@ -147,5 +182,4 @@ var ErrS1 = errors.New("operation failed due to a bad request")   // باید ا
 
 ## tips
 
-### 
-
+###
