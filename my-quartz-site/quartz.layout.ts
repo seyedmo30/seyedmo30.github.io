@@ -41,7 +41,18 @@ export const defaultContentPageLayout: PageLayout = {
     Component.Explorer(),
   ],
   right: [
-    Component.Graph(),
+    // Component.Graph(),
+      Component.DesktopOnly(
+    Component.AuthorProfile({
+      name: "Mostafa",
+      title: "Senior Software Engineer",
+      bio: "Golang • Distributed Systems • Software Architecture",
+      avatar: "profile.webp",
+      github: "https://github.com/seyedmo30",
+      linkedin: "https://www.linkedin.com/in/mo30/",
+      email: "seyed.mo30@gmail.com",
+    }),
+  ),
     Component.DesktopOnly(Component.TableOfContents()),
     Component.Backlinks(),
   ],

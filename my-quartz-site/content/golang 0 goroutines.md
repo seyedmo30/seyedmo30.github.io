@@ -311,7 +311,7 @@ func main() {
 
 ---
 
-# جلوگیری از Deadlock
+### جلوگیری از Deadlock
 
 - استفاده از **directional channel**  
 - طراحی معماری بدون وابستگی‌های حلقوی  
@@ -322,7 +322,30 @@ func main() {
 
 ---
 
-# Error Handling by Channels
+### safe close channels
+
+دقت کنیم اگه ۲ بار یه چنل رو کلوز کنیم  پنیک می خوریم.
+
+اما می تونیم چندین بار Cancel()  در context  رو کال کنیم و مشکلی نداره و تنها بار اول  حافظه رو ریکلیم می کنه. راه حل استفاده از Once  هست
+
+```go
+ch := make(chan struct{})
+var once sync.Once
+
+safeClose := func() {
+    once.Do(func() {
+        close(ch)
+    })
+}
+
+defer safeClose()
+
+safeClose()
+safeClose()
+safeClose()
+```
+
+### Error Handling by Channels
 
 در حالت‌هایی که Workerها در حلقه‌ای بی‌نهایت از channel می‌خوانند، برای تشخیص اینکه هر پاسخ مربوط به کدام درخواست است، می‌توان از ساختار زیر استفاده کرد:
 

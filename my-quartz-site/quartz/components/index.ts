@@ -22,9 +22,12 @@ import RecentNotes from "./RecentNotes"
 import Breadcrumbs from "./Breadcrumbs"
 import Comments from "./Comments"
 import Flex from "./Flex"
+import AuthorProfile from "./AuthorProfile"
 import ConditionalRender from "./ConditionalRender"
 
+
 export {
+  AuthorProfile,
   ArticleTitle,
   Content,
   TagContent,
