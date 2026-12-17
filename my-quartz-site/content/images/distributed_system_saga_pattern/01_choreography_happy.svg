@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="956" viewBox="0 0 1240 956" role="img">
+<title>Choreography: happy path</title>
+<defs>
+<marker id="arrow-blue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 1 L 8 5 L 0 9 Z" fill="#2563EB"/></marker>
+<marker id="arrow-green" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 1 L 8 5 L 0 9 Z" fill="#12805C"/></marker>
+<marker id="arrow-red" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 1 L 8 5 L 0 9 Z" fill="#C9364F"/></marker>
+<marker id="arrow-orange" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 1 L 8 5 L 0 9 Z" fill="#B56312"/></marker>
+<marker id="arrow-muted" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 1 L 8 5 L 0 9 Z" fill="#61718A"/></marker>
+</defs>
+<rect x="0" y="0" width="1240" height="956" rx="0" fill="#F4F7FB"/>
+<rect x="16" y="16" width="1208" height="924" rx="20" fill="#FFFFFF" stroke="#DCE4EF" stroke-width="1"/>
+<rect x="16" y="16" width="8" height="924" rx="4" fill="#2563EB"/>
+<text x="48" y="60" font-family="Lato, DejaVu Sans, sans-serif" font-size="29" fill="#172B4D" text-anchor="start" font-weight="bold">01  CHOREOGRAPHY</text>
+<rect x="960" y="32" width="232" height="42" rx="21" fill="#E8F6EF"/>
+<text x="1076" y="60" font-family="Lato, DejaVu Sans, sans-serif" font-size="19" fill="#12805C" text-anchor="middle" font-weight="bold">HAPPY PATH</text>
+<text x="48" y="101" font-family="Lato, DejaVu Sans, sans-serif" font-size="20" fill="#61718A" text-anchor="start" font-weight="normal">Events travel via the event bus. Each consumer decides its own next action.</text>
+<line x1="170" y1="205" x2="170" y2="743" stroke="#C7D1E0" stroke-width="1.5" stroke-dasharray="5 7"/>
+<rect x="64" y="134" width="212" height="74" rx="12" fill="#F8FAFD" stroke="#DCE4EF" stroke-width="1"/>
+<rect x="64" y="134" width="212" height="5" rx="2" fill="#172B4D"/>
+<text x="170" y="166" font-family="Lato, DejaVu Sans, sans-serif" font-size="21" fill="#172B4D" text-anchor="middle" font-weight="bold">Order Service</text>
+<text x="170" y="190" font-family="Lato, DejaVu Sans, sans-serif" font-size="13.5" fill="#61718A" text-anchor="middle" font-weight="normal">owns order state</text>
+<line x1="470" y1="205" x2="470" y2="743" stroke="#C7D1E0" stroke-width="1.5" stroke-dasharray="5 7"/>
+<rect x="364" y="134" width="212" height="74" rx="12" fill="#F8FAFD" stroke="#DCE4EF" stroke-width="1"/>
+<rect x="364" y="134" width="212" height="5" rx="2" fill="#087F8C"/>
+<text x="470" y="166" font-family="Lato, DejaVu Sans, sans-serif" font-size="21" fill="#087F8C" text-anchor="middle" font-weight="bold">Inventory</text>
+<text x="470" y="190" font-family="Lato, DejaVu Sans, sans-serif" font-size="13.5" fill="#61718A" text-anchor="middle" font-weight="normal">owns stock reservations</text>
+<line x1="770" y1="205" x2="770" y2="743" stroke="#C7D1E0" stroke-width="1.5" stroke-dasharray="5 7"/>
+<rect x="664" y="134" width="212" height="74" rx="12" fill="#F8FAFD" stroke="#DCE4EF" stroke-width="1"/>
+<rect x="664" y="134" width="212" height="5" rx="2" fill="#7353BA"/>
+<text x="770" y="166" font-family="Lato, DejaVu Sans, sans-serif" font-size="21" fill="#7353BA" text-anchor="middle" font-weight="bold">Payment</text>
+<text x="770" y="190" font-family="Lato, DejaVu Sans, sans-serif" font-size="13.5" fill="#61718A" text-anchor="middle" font-weight="normal">owns wallet transactions</text>
+<line x1="1070" y1="205" x2="1070" y2="743" stroke="#C7D1E0" stroke-width="1.5" stroke-dasharray="5 7"/>
+<rect x="964" y="134" width="212" height="74" rx="12" fill="#F8FAFD" stroke="#DCE4EF" stroke-width="1"/>
+<rect x="964" y="134" width="212" height="5" rx="2" fill="#B56312"/>
+<text x="1070" y="166" font-family="Lato, DejaVu Sans, sans-serif" font-size="21" fill="#B56312" text-anchor="middle" font-weight="bold">Shipping</text>
+<text x="1070" y="190" font-family="Lato, DejaVu Sans, sans-serif" font-size="13.5" fill="#61718A" text-anchor="middle" font-weight="normal">owns shipment preparation</text>
+<rect x="62" y="232" width="216" height="36" rx="9" fill="#EDF3FF"/>
+<text x="170" y="256" font-family="Lato, DejaVu Sans, sans-serif" font-size="18" fill="#2563EB" text-anchor="middle" font-weight="bold">Create order: PENDING</text>
+<line x1="170" y1="316" x2="470" y2="316" stroke="#2563EB" stroke-width="2.4" stroke-dasharray="7 5" marker-end="url(#arrow-blue)"/>
+<circle cx="170" cy="316" r="3.8" fill="#2563EB"/>
+<text x="320.0" y="304" font-family="Lato, DejaVu Sans, sans-serif" font-size="21" fill="#2563EB" text-anchor="middle" font-weight="bold">OrderPlaced</text>
+<rect x="44" y="304" width="26" height="26" rx="13" fill="#2563EB"/>
+<text x="57" y="322" font-family="Lato, DejaVu Sans, sans-serif" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+<rect x="362" y="338" width="216" height="36" rx="9" fill="#E8F6EF"/>
+<text x="470" y="362" font-family="Lato, DejaVu Sans, sans-serif" font-size="18" fill="#12805C" text-anchor="middle" font-weight="bold">Reserve 1 unit</text>
+<line x1="470" y1="422" x2="770" y2="422" stroke="#2563EB" stroke-width="2.4" stroke-dasharray="7 5" marker-end="url(#arrow-blue)"/>
+<circle cx="470" cy="422" r="3.8" fill="#2563EB"/>
+<text x="620.0" y="410" font-family="Lato, DejaVu Sans, sans-serif" font-size="21" fill="#2563EB" text-anchor="middle" font-weight="bold">InventoryReserved</text>
+<rect x="44" y="410" width="26" height="26" rx="13" fill="#2563EB"/>
+<text x="57" y="428" font-family="Lato, DejaVu Sans, sans-serif" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+<rect x="662" y="444" width="216" height="54" rx="9" fill="#E8F6EF"/>
+<text x="770" y="468" font-family="Lato, DejaVu Sans, sans-serif" font-size="18" fill="#12805C" text-anchor="middle" font-weight="bold">Debit wallet</text>
+<text x="770" y="487" font-family="Lato, DejaVu Sans, sans-serif" font-size="14" fill="#61718A" text-anchor="middle" font-weight="normal">20,000,000 toman</text>
+<line x1="770" y1="540" x2="1070" y2="540" stroke="#2563EB" stroke-width="2.4" stroke-dasharray="7 5" marker-end="url(#arrow-blue)"/>
+<circle cx="770" cy="540" r="3.8" fill="#2563EB"/>
+<text x="920.0" y="528" font-family="Lato, DejaVu Sans, sans-serif" font-size="21" fill="#2563EB" text-anchor="middle" font-weight="bold">PaymentCaptured</text>
+<rect x="44" y="528" width="26" height="26" rx="13" fill="#2563EB"/>
+<text x="57" y="546" font-family="Lato, DejaVu Sans, sans-serif" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+<rect x="962" y="562" width="216" height="36" rx="9" fill="#E8F6EF"/>
+<text x="1070" y="586" font-family="Lato, DejaVu Sans, sans-serif" font-size="18" fill="#12805C" text-anchor="middle" font-weight="bold">Prepare shipment</text>
+<line x1="1070" y1="656" x2="170" y2="656" stroke="#2563EB" stroke-width="2.4" stroke-dasharray="7 5" marker-end="url(#arrow-blue)"/>
+<circle cx="1070" cy="656" r="3.8" fill="#2563EB"/>
+<text x="620.0" y="644" font-family="Lato, DejaVu Sans, sans-serif" font-size="21" fill="#2563EB" text-anchor="middle" font-weight="bold">ShipmentPrepared</text>
+<rect x="44" y="644" width="26" height="26" rx="13" fill="#2563EB"/>
+<text x="57" y="662" font-family="Lato, DejaVu Sans, sans-serif" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">4</text>
+<rect x="62" y="678" width="216" height="36" rx="9" fill="#E8F6EF"/>
+<text x="170" y="702" font-family="Lato, DejaVu Sans, sans-serif" font-size="18" fill="#12805C" text-anchor="middle" font-weight="bold">Mark CONFIRMED</text>
+<rect x="40" y="770" width="1160" height="100" rx="12" fill="#EAF6F0"/>
+<text x="60" y="799" font-family="Lato, DejaVu Sans, sans-serif" font-size="16" fill="#12805C" text-anchor="start" font-weight="bold">FINAL BUSINESS STATE</text>
+<text x="60" y="825" font-family="Lato, DejaVu Sans, sans-serif" font-size="13" fill="#61718A" text-anchor="start" font-weight="bold">ORDER</text>
+<text x="60" y="851" font-family="Lato, DejaVu Sans, sans-serif" font-size="20" fill="#172B4D" text-anchor="start" font-weight="bold">CONFIRMED</text>
+<text x="348" y="825" font-family="Lato, DejaVu Sans, sans-serif" font-size="13" fill="#61718A" text-anchor="start" font-weight="bold">STOCK</text>
+<text x="348" y="851" font-family="Lato, DejaVu Sans, sans-serif" font-size="20" fill="#172B4D" text-anchor="start" font-weight="bold">RESERVED</text>
+<text x="636" y="825" font-family="Lato, DejaVu Sans, sans-serif" font-size="13" fill="#61718A" text-anchor="start" font-weight="bold">PAYMENT</text>
+<text x="636" y="851" font-family="Lato, DejaVu Sans, sans-serif" font-size="20" fill="#172B4D" text-anchor="start" font-weight="bold">CAPTURED</text>
+<text x="924" y="825" font-family="Lato, DejaVu Sans, sans-serif" font-size="13" fill="#61718A" text-anchor="start" font-weight="bold">SHIPMENT</text>
+<text x="924" y="851" font-family="Lato, DejaVu Sans, sans-serif" font-size="20" fill="#172B4D" text-anchor="start" font-weight="bold">READY</text>
+<text x="48" y="901" font-family="Lato, DejaVu Sans, sans-serif" font-size="15" fill="#61718A" text-anchor="start" font-weight="normal">Dashed arrows = events delivered through a broker; the broker is omitted for clarity.</text>
+<text x="48" y="923" font-family="Lato, DejaVu Sans, sans-serif" font-size="15" fill="#61718A" text-anchor="start" font-weight="normal">Illustrative checkout saga; shipment preparation is not physical delivery.</text>
+</svg>
