@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="266" viewBox="0 0 900 266" role="img" aria-labelledby="title desc"><title id="title">Semaphore</title><desc id="desc">Three permits bound active operations; release after completion.</desc><defs>
+<marker id="a-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#79bfff"/></marker>
+<marker id="a-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#64e0be"/></marker>
+<marker id="a-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffd18a"/></marker>
+<marker id="a-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#b9a6ff"/></marker>
+<marker id="a-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffa3a6"/></marker>
+<marker id="a-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#a8bdd5"/></marker>
+</defs>
+<rect x="1" y="1" width="898" height="264" rx="14" fill="#101b2d" stroke="#425674" stroke-width="1.5"/>
+<rect x="26" y="25" width="5" height="41" rx="2" fill="#79bfff" stroke="none" stroke-width="1.5"/>
+<text x="43" y="40" fill="#f1f6ff" font-family="Inter, system-ui, Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start">Semaphore</text>
+<text x="44" y="62" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="start">Three permits bound active operations; release after completion.</text>
+<path d="M 206 145 L 275 145" fill="none" stroke="#79bfff" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#a-blue)"/>
+<path d="M 535 145 L 612 145" fill="none" stroke="#64e0be" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#a-green)"/>
+<rect x="32" y="105" width="174" height="80" rx="9" fill="#16263b" stroke="#79bfff" stroke-width="1.5"/>
+<text x="119.0" y="143.0" fill="#79bfff" font-family="Inter, system-ui, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Pending jobs</text>
+<text x="119.0" y="164.0" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">wait for permit</text>
+<rect x="275" y="91" width="260" height="108" rx="10" fill="#16263b" stroke="#ffd18a" stroke-width="1.5"/>
+<text x="405" y="115" fill="#ffd18a" font-family="Inter, system-ui, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle">Permit capacity = 3</text>
+<rect x="297" y="132" width="62" height="43" rx="7" fill="#101b2d" stroke="#64e0be" stroke-width="1.5"/>
+<text x="328" y="158" fill="#64e0be" font-family="Inter, system-ui, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle">1</text>
+<rect x="370" y="132" width="62" height="43" rx="7" fill="#101b2d" stroke="#64e0be" stroke-width="1.5"/>
+<text x="401" y="158" fill="#64e0be" font-family="Inter, system-ui, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle">2</text>
+<rect x="443" y="132" width="62" height="43" rx="7" fill="#101b2d" stroke="#64e0be" stroke-width="1.5"/>
+<text x="474" y="158" fill="#64e0be" font-family="Inter, system-ui, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle">3</text>
+<rect x="612" y="105" width="255" height="80" rx="9" fill="#16263b" stroke="#64e0be" stroke-width="1.5"/>
+<text x="739.5" y="143.0" fill="#64e0be" font-family="Inter, system-ui, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Active operations</text>
+<text x="739.5" y="164.0" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">at most 3</text>
+<path d="M 740 185 L 740 219 L 405 219 L 405 199" fill="none" stroke="#ffd18a" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5" marker-end="url(#a-amber)"/>
+<text x="603" y="211" fill="#ffd18a" font-family="Inter, system-ui, Arial, sans-serif" font-size="12" font-weight="500" text-anchor="middle">release</text>
+<text x="30" y="250" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="start">Acquire before spawning when the number of waiting goroutines must also be bounded.</text>
+</svg>

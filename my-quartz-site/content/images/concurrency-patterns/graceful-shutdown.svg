@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="289" viewBox="0 0 900 289" role="img" aria-labelledby="title desc"><title id="title">Graceful Shutdown</title><desc id="desc">Stop accepting new work, drain what was accepted, then release resources.</desc><defs>
+<marker id="a-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#79bfff"/></marker>
+<marker id="a-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#64e0be"/></marker>
+<marker id="a-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffd18a"/></marker>
+<marker id="a-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#b9a6ff"/></marker>
+<marker id="a-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffa3a6"/></marker>
+<marker id="a-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#a8bdd5"/></marker>
+</defs>
+<rect x="1" y="1" width="898" height="287" rx="14" fill="#101b2d" stroke="#425674" stroke-width="1.5"/>
+<rect x="26" y="25" width="5" height="41" rx="2" fill="#79bfff" stroke="none" stroke-width="1.5"/>
+<text x="43" y="40" fill="#f1f6ff" font-family="Inter, system-ui, Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start">Graceful Shutdown</text>
+<text x="44" y="62" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="start">Stop accepting new work, drain what was accepted, then release resources.</text>
+<path d="M 206 134 L 240 134" fill="none" stroke="#64e0be" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#a-green)"/>
+<path d="M 420 134 L 454 134" fill="none" stroke="#64e0be" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#a-green)"/>
+<path d="M 634 134 L 668 134" fill="none" stroke="#64e0be" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#a-green)"/>
+<rect x="26" y="94" width="180" height="80" rx="9" fill="#16263b" stroke="#79bfff" stroke-width="1.5"/>
+<text x="116.0" y="132.0" fill="#79bfff" font-family="Inter, system-ui, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Stop intake</text>
+<text x="116.0" y="153.0" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">reject new jobs</text>
+<rect x="240" y="94" width="180" height="80" rx="9" fill="#16263b" stroke="#79bfff" stroke-width="1.5"/>
+<text x="330.0" y="132.0" fill="#79bfff" font-family="Inter, system-ui, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Close input</text>
+<text x="330.0" y="153.0" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">after producers exit</text>
+<rect x="454" y="94" width="180" height="80" rx="9" fill="#16263b" stroke="#64e0be" stroke-width="1.5"/>
+<text x="544.0" y="132.0" fill="#64e0be" font-family="Inter, system-ui, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Drain / join</text>
+<text x="544.0" y="153.0" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">finish accepted work</text>
+<rect x="668" y="94" width="180" height="80" rx="9" fill="#16263b" stroke="#64e0be" stroke-width="1.5"/>
+<text x="758.0" y="132.0" fill="#64e0be" font-family="Inter, system-ui, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Release</text>
+<text x="758.0" y="153.0" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">close resources</text>
+<path d="M 544 174 L 544 207 L 450 207" fill="none" stroke="#ffd18a" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5" marker-end="url(#a-amber)"/>
+<rect x="244" y="198" width="206" height="45" rx="9" fill="#16263b" stroke="#ffd18a" stroke-width="1.5"/>
+<text x="347.0" y="218.5" fill="#ffd18a" font-family="Inter, system-ui, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Deadline exceeded</text>
+<text x="347.0" y="239.5" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">cancel / recover</text>
+<text x="30" y="273" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="start">Use a separate shutdown budget; preserve or requeue unfinished durable jobs.</text>
+</svg>

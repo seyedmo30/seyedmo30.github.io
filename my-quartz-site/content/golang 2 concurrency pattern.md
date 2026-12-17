@@ -77,6 +77,8 @@ func consumer(inputCh chan int, resultCh chan Result) {
 }
 ```
 
+وجود goroutine و بستن channel از ویژگی‌های رایج پیاده‌سازی هستند، نه الزام ذاتی پترن.  مثلا اگر گریسفول شات داون نداریم نیاز نیست
+
 ---
 
 ## پترن Fan-In
@@ -96,10 +98,14 @@ func consumer(inputCh chan int, resultCh chan Result) {
 
 به بیان دیگر، یک goroutine داده‌ها را تولید کرده و چندین goroutine مصرف‌کننده آن‌ها را از channel دریافت می‌کنند.
 
-> این الگو شبیه Worker Pool است، اما تفاوت این است که در Fan-Out، هر goroutine خروجی خود را در channel مخصوص خودش می‌ریزد.
+تفاوت آن با Fan-Out در مدیریت مجموعهٔ workerها و محدودسازی هم‌زمانی است، نه تعداد channelهای خروجی.
+
+نیازی نیست هر worker یک channel خروجی مستقل داشته باشد.
 
 ![alt text](images/iii3.png)
 ![alt text](images/iii4.png)
+
+
 
 ---
 

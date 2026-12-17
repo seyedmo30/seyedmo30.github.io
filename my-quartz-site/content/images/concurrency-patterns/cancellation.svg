@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="287" viewBox="0 0 900 287" role="img" aria-labelledby="title desc"><title id="title">Cancellation vs completion</title><desc id="desc">Signaling a stop and waiting for completion are separate operations.</desc><defs>
+<marker id="a-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#79bfff"/></marker>
+<marker id="a-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#64e0be"/></marker>
+<marker id="a-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffd18a"/></marker>
+<marker id="a-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#b9a6ff"/></marker>
+<marker id="a-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffa3a6"/></marker>
+<marker id="a-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#a8bdd5"/></marker>
+</defs>
+<rect x="1" y="1" width="898" height="285" rx="14" fill="#101b2d" stroke="#425674" stroke-width="1.5"/>
+<rect x="26" y="25" width="5" height="41" rx="2" fill="#79bfff" stroke="none" stroke-width="1.5"/>
+<text x="43" y="40" fill="#f1f6ff" font-family="Inter, system-ui, Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start">Cancellation vs completion</text>
+<text x="44" y="62" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="start">Signaling a stop and waiting for completion are separate operations.</text>
+<rect x="34" y="92" width="194" height="67" rx="9" fill="#16263b" stroke="#ffd18a" stroke-width="1.5"/>
+<text x="131.0" y="123.5" fill="#ffd18a" font-family="Inter, system-ui, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Caller</text>
+<text x="131.0" y="144.5" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">cancel()</text>
+<rect x="354" y="92" width="192" height="67" rx="9" fill="#16263b" stroke="#79bfff" stroke-width="1.5"/>
+<text x="450.0" y="123.5" fill="#79bfff" font-family="Inter, system-ui, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Worker group</text>
+<text x="450.0" y="144.5" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">observe ctx.Done()</text>
+<rect x="672" y="92" width="194" height="67" rx="9" fill="#16263b" stroke="#64e0be" stroke-width="1.5"/>
+<text x="769.0" y="123.5" fill="#64e0be" font-family="Inter, system-ui, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Cleanup</text>
+<text x="769.0" y="144.5" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">release / return</text>
+<path d="M 228 125 L 354 125" fill="none" stroke="#ffd18a" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5" marker-end="url(#a-amber)"/>
+<path d="M 546 125 L 672 125" fill="none" stroke="#64e0be" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#a-green)"/>
+<path d="M 768 159 L 768 204 L 131 204 L 131 159" fill="none" stroke="#b9a6ff" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#a-purple)"/>
+<rect x="342" y="191" width="216" height="27" rx="6" fill="#16263b" stroke="#b9a6ff" stroke-width="1.5"/>
+<text x="450.0" y="209" fill="#b9a6ff" font-family="Inter, system-ui, Arial, sans-serif" font-size="12" font-weight="650" text-anchor="middle">WaitGroup / errgroup.Wait</text>
+<text x="450" y="250" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="middle">cancel requests a stop; Wait confirms that registered work has returned.</text>
+<text x="30" y="271" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="start">Cancellation is cooperative, not a goroutine kill operation.</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="267" viewBox="0 0 900 267" role="img" aria-labelledby="title desc"><title id="title">Pipeline</title><desc id="desc">Each stage consumes input, transforms it and owns its output.</desc><defs>
+<marker id="a-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#79bfff"/></marker>
+<marker id="a-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#64e0be"/></marker>
+<marker id="a-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffd18a"/></marker>
+<marker id="a-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#b9a6ff"/></marker>
+<marker id="a-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffa3a6"/></marker>
+<marker id="a-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#a8bdd5"/></marker>
+</defs>
+<rect x="1" y="1" width="898" height="265" rx="14" fill="#101b2d" stroke="#425674" stroke-width="1.5"/>
+<rect x="26" y="25" width="5" height="41" rx="2" fill="#79bfff" stroke="none" stroke-width="1.5"/>
+<text x="43" y="40" fill="#f1f6ff" font-family="Inter, system-ui, Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start">Pipeline</text>
+<text x="44" y="62" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="start">Each stage consumes input, transforms it and owns its output.</text>
+<path d="M 207 128 L 251 128" fill="none" stroke="#79bfff" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#a-blue)"/>
+<path d="M 428 128 L 472 128" fill="none" stroke="#79bfff" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#a-blue)"/>
+<path d="M 649 128 L 693 128" fill="none" stroke="#79bfff" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#a-blue)"/>
+<rect x="30" y="91" width="177" height="74" rx="9" fill="#16263b" stroke="#64e0be" stroke-width="1.5"/>
+<text x="118.5" y="126.0" fill="#64e0be" font-family="Inter, system-ui, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Source</text>
+<text x="118.5" y="147.0" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">generate</text>
+<rect x="251" y="91" width="177" height="74" rx="9" fill="#16263b" stroke="#79bfff" stroke-width="1.5"/>
+<text x="339.5" y="126.0" fill="#79bfff" font-family="Inter, system-ui, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Transform</text>
+<text x="339.5" y="147.0" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">stage 1</text>
+<rect x="472" y="91" width="177" height="74" rx="9" fill="#16263b" stroke="#79bfff" stroke-width="1.5"/>
+<text x="560.5" y="126.0" fill="#79bfff" font-family="Inter, system-ui, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Validate</text>
+<text x="560.5" y="147.0" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">stage 2</text>
+<rect x="693" y="91" width="177" height="74" rx="9" fill="#16263b" stroke="#b9a6ff" stroke-width="1.5"/>
+<text x="781.5" y="126.0" fill="#b9a6ff" font-family="Inter, system-ui, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Sink</text>
+<text x="781.5" y="147.0" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">consume</text>
+<rect x="308" y="190" width="284" height="36" rx="7" fill="#16263b" stroke="#ffd18a" stroke-width="1.5"/>
+<text x="450" y="213" fill="#ffd18a" font-family="Inter, system-ui, Arial, sans-serif" font-size="15" font-weight="650" text-anchor="middle">Shared context / cancellation</text>
+<path d="M 450 190 L 450 178 L 118.5 178 L 118.5 165" fill="none" stroke="#ffd18a" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5" marker-end="url(#a-amber)"/>
+<path d="M 450 190 L 450 178 L 339.5 178 L 339.5 165" fill="none" stroke="#ffd18a" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5" marker-end="url(#a-amber)"/>
+<path d="M 450 190 L 450 178 L 560.5 178 L 560.5 165" fill="none" stroke="#ffd18a" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5" marker-end="url(#a-amber)"/>
+<path d="M 450 190 L 450 178 L 781.5 178 L 781.5 165" fill="none" stroke="#ffd18a" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5" marker-end="url(#a-amber)"/>
+<text x="30" y="251" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="start">Every blocking send / receive must be able to exit when required.</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310" role="img" aria-labelledby="title desc"><title id="title">Backpressure</title><desc id="desc">When arrivals exceed service capacity, the queue needs a policy.</desc><defs>
+<marker id="a-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#79bfff"/></marker>
+<marker id="a-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#64e0be"/></marker>
+<marker id="a-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffd18a"/></marker>
+<marker id="a-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#b9a6ff"/></marker>
+<marker id="a-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffa3a6"/></marker>
+<marker id="a-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#a8bdd5"/></marker>
+</defs>
+<rect x="1" y="1" width="898" height="308" rx="14" fill="#101b2d" stroke="#425674" stroke-width="1.5"/>
+<rect x="26" y="25" width="5" height="41" rx="2" fill="#79bfff" stroke="none" stroke-width="1.5"/>
+<text x="43" y="40" fill="#f1f6ff" font-family="Inter, system-ui, Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start">Backpressure</text>
+<text x="44" y="62" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="start">When arrivals exceed service capacity, the queue needs a policy.</text>
+<rect x="30" y="101" width="171" height="65" rx="9" fill="#16263b" stroke="#79bfff" stroke-width="1.5"/>
+<text x="115.5" y="131.5" fill="#79bfff" font-family="Inter, system-ui, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Producer</text>
+<text x="115.5" y="152.5" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">100 jobs / sec</text>
+<path d="M 201 133 L 264 133" fill="none" stroke="#79bfff" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#a-blue)"/>
+<rect x="264" y="90" width="300" height="86" rx="10" fill="#16263b" stroke="#ffd18a" stroke-width="1.5"/>
+<text x="414" y="113" fill="#ffd18a" font-family="Inter, system-ui, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle">Bounded queue / full</text>
+<rect x="286" y="128" width="35" height="31" rx="4" fill="#101b2d" stroke="#ffd18a" stroke-width="1.5"/>
+<text x="303.5" y="149" fill="#ffd18a" font-family="Inter, system-ui, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="middle">1</text>
+<rect x="329" y="128" width="35" height="31" rx="4" fill="#101b2d" stroke="#ffd18a" stroke-width="1.5"/>
+<text x="346.5" y="149" fill="#ffd18a" font-family="Inter, system-ui, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="middle">2</text>
+<rect x="372" y="128" width="35" height="31" rx="4" fill="#101b2d" stroke="#ffd18a" stroke-width="1.5"/>
+<text x="389.5" y="149" fill="#ffd18a" font-family="Inter, system-ui, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="middle">3</text>
+<rect x="415" y="128" width="35" height="31" rx="4" fill="#101b2d" stroke="#ffd18a" stroke-width="1.5"/>
+<text x="432.5" y="149" fill="#ffd18a" font-family="Inter, system-ui, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="middle">4</text>
+<rect x="458" y="128" width="35" height="31" rx="4" fill="#101b2d" stroke="#ffd18a" stroke-width="1.5"/>
+<text x="475.5" y="149" fill="#ffd18a" font-family="Inter, system-ui, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="middle">5</text>
+<rect x="501" y="128" width="35" height="31" rx="4" fill="#101b2d" stroke="#ffd18a" stroke-width="1.5"/>
+<text x="518.5" y="149" fill="#ffd18a" font-family="Inter, system-ui, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="middle">6</text>
+<path d="M 564 133 L 628 133" fill="none" stroke="#64e0be" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#a-green)"/>
+<rect x="628" y="101" width="242" height="65" rx="9" fill="#16263b" stroke="#64e0be" stroke-width="1.5"/>
+<text x="749.0" y="131.5" fill="#64e0be" font-family="Inter, system-ui, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Consumer</text>
+<text x="749.0" y="152.5" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">80 jobs / sec</text>
+<path d="M 414 176 L 414 196" fill="none" stroke="#ffd18a" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5" marker-end="url(#a-amber)"/>
+<text x="450" y="208" fill="#ffd18a" font-family="Inter, system-ui, Arial, sans-serif" font-size="12" font-weight="500" text-anchor="middle">Choose an overload policy</text>
+<rect x="29" y="215" width="154" height="27" rx="6" fill="#16263b" stroke="#79bfff" stroke-width="1.5"/>
+<text x="106.0" y="233" fill="#79bfff" font-family="Inter, system-ui, Arial, sans-serif" font-size="12" font-weight="650" text-anchor="middle">Block</text>
+<rect x="201" y="215" width="154" height="27" rx="6" fill="#16263b" stroke="#ffa3a6" stroke-width="1.5"/>
+<text x="278.0" y="233" fill="#ffa3a6" font-family="Inter, system-ui, Arial, sans-serif" font-size="12" font-weight="650" text-anchor="middle">Reject</text>
+<rect x="373" y="215" width="154" height="27" rx="6" fill="#16263b" stroke="#ffd18a" stroke-width="1.5"/>
+<text x="450.0" y="233" fill="#ffd18a" font-family="Inter, system-ui, Arial, sans-serif" font-size="12" font-weight="650" text-anchor="middle">Drop</text>
+<rect x="545" y="215" width="154" height="27" rx="6" fill="#16263b" stroke="#b9a6ff" stroke-width="1.5"/>
+<text x="622.0" y="233" fill="#b9a6ff" font-family="Inter, system-ui, Arial, sans-serif" font-size="12" font-weight="650" text-anchor="middle">Coalesce</text>
+<rect x="717" y="215" width="154" height="27" rx="6" fill="#16263b" stroke="#64e0be" stroke-width="1.5"/>
+<text x="794.0" y="233" fill="#64e0be" font-family="Inter, system-ui, Arial, sans-serif" font-size="12" font-weight="650" text-anchor="middle">Durable queue</text>
+<text x="450" y="274" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="15" font-weight="500" text-anchor="middle">Without a policy, backlog grows by about 20 jobs / sec.</text>
+<text x="30" y="294" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="start">An in-memory channel does not provide durability.</text>
+</svg>

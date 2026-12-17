@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="344" viewBox="0 0 900 344" role="img" aria-labelledby="title desc"><title id="title">Clean Architecture</title><desc id="desc">Concurrency belongs where its lifecycle and responsibilities are defined.</desc><defs>
+<marker id="a-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#79bfff"/></marker>
+<marker id="a-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#64e0be"/></marker>
+<marker id="a-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffd18a"/></marker>
+<marker id="a-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#b9a6ff"/></marker>
+<marker id="a-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffa3a6"/></marker>
+<marker id="a-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#a8bdd5"/></marker>
+</defs>
+<rect x="1" y="1" width="898" height="342" rx="14" fill="#101b2d" stroke="#425674" stroke-width="1.5"/>
+<rect x="26" y="25" width="5" height="41" rx="2" fill="#79bfff" stroke="none" stroke-width="1.5"/>
+<text x="43" y="40" fill="#f1f6ff" font-family="Inter, system-ui, Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start">Clean Architecture</text>
+<text x="44" y="62" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="start">Concurrency belongs where its lifecycle and responsibilities are defined.</text>
+<rect x="45" y="93" width="239" height="69" rx="9" fill="#16263b" stroke="#79bfff" stroke-width="1.5"/>
+<text x="164.5" y="125.5" fill="#79bfff" font-family="Inter, system-ui, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Transport</text>
+<text x="164.5" y="146.5" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">HTTP / gRPC / consumer</text>
+<rect x="331" y="93" width="239" height="69" rx="9" fill="#16263b" stroke="#b9a6ff" stroke-width="1.5"/>
+<text x="450.5" y="125.5" fill="#b9a6ff" font-family="Inter, system-ui, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Application</text>
+<text x="450.5" y="146.5" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">orchestration / lifecycle</text>
+<rect x="616" y="93" width="239" height="69" rx="9" fill="#16263b" stroke="#64e0be" stroke-width="1.5"/>
+<text x="735.5" y="125.5" fill="#64e0be" font-family="Inter, system-ui, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Domain</text>
+<text x="735.5" y="146.5" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">business rules</text>
+<path d="M 284 127 L 331 127" fill="none" stroke="#79bfff" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#a-blue)"/>
+<path d="M 570 127 L 616 127" fill="none" stroke="#64e0be" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#a-green)"/>
+<rect x="331" y="221" width="239" height="65" rx="9" fill="#16263b" stroke="#b9a6ff" stroke-width="1.5"/>
+<text x="450.5" y="251.5" fill="#b9a6ff" font-family="Inter, system-ui, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Ports / contracts</text>
+<text x="450.5" y="272.5" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">defined by inner layer</text>
+<rect x="45" y="221" width="239" height="65" rx="9" fill="#16263b" stroke="#ffd18a" stroke-width="1.5"/>
+<text x="164.5" y="251.5" fill="#ffd18a" font-family="Inter, system-ui, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Infrastructure</text>
+<text x="164.5" y="272.5" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">RPC / DB / broker</text>
+<path d="M 450 162 L 450 221" fill="none" stroke="#b9a6ff" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#a-purple)"/>
+<path d="M 284 253 L 331 253" fill="none" stroke="#ffd18a" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#a-amber)"/>
+<text x="675" y="210" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="start">Dependency direction</text>
+<path d="M 675 229 L 813 229" fill="none" stroke="#64e0be" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#a-green)"/>
+<text x="675" y="253" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="start">toward inner contracts</text>
+<text x="30" y="328" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="start">Separate domain invariants from transport, queue and resource management.</text>
+</svg>

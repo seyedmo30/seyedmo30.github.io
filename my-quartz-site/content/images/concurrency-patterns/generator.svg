@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="246" viewBox="0 0 900 246" role="img" aria-labelledby="title desc"><title id="title">Generator</title><desc id="desc">A producer exposes a stream and owns its output.</desc><defs>
+<marker id="a-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#79bfff"/></marker>
+<marker id="a-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#64e0be"/></marker>
+<marker id="a-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffd18a"/></marker>
+<marker id="a-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#b9a6ff"/></marker>
+<marker id="a-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffa3a6"/></marker>
+<marker id="a-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#a8bdd5"/></marker>
+</defs>
+<rect x="1" y="1" width="898" height="244" rx="14" fill="#101b2d" stroke="#425674" stroke-width="1.5"/>
+<rect x="26" y="25" width="5" height="41" rx="2" fill="#79bfff" stroke="none" stroke-width="1.5"/>
+<text x="43" y="40" fill="#f1f6ff" font-family="Inter, system-ui, Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start">Generator</text>
+<text x="44" y="62" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="start">A producer exposes a stream and owns its output.</text>
+<path d="M 225 133 L 330 133" fill="none" stroke="#79bfff" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#a-blue)"/>
+<path d="M 565 133 L 665 133" fill="none" stroke="#79bfff" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#a-blue)"/>
+<path d="M 735 170 L 735 195 L 135 195 L 135 171" fill="none" stroke="#ffd18a" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5" marker-end="url(#a-amber)"/>
+<rect x="38" y="94" width="187" height="77" rx="9" fill="#16263b" stroke="#64e0be" stroke-width="1.5"/>
+<text x="131.5" y="130.5" fill="#64e0be" font-family="Inter, system-ui, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Generator</text>
+<text x="131.5" y="151.5" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">produce / close</text>
+<rect x="330" y="105" width="235" height="56" rx="9" fill="#16263b" stroke="#79bfff" stroke-width="1.5"/>
+<text x="447.5" y="131.0" fill="#79bfff" font-family="Inter, system-ui, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">&lt;-chan T</text>
+<text x="447.5" y="152.0" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">data stream</text>
+<rect x="665" y="94" width="196" height="77" rx="9" fill="#16263b" stroke="#b9a6ff" stroke-width="1.5"/>
+<text x="763.0" y="130.5" fill="#b9a6ff" font-family="Inter, system-ui, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Consumer</text>
+<text x="763.0" y="151.5" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">range / receive</text>
+<rect x="362" y="183" width="173" height="27" rx="6" fill="#16263b" stroke="#ffd18a" stroke-width="1.5"/>
+<text x="448.5" y="201" fill="#ffd18a" font-family="Inter, system-ui, Arial, sans-serif" font-size="12" font-weight="650" text-anchor="middle">cancel signal</text>
+<text x="30" y="230" fill="#a8bdd5" font-family="Inter, system-ui, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="start">Data flows left to right; cancellation can stop the producer.</text>
+</svg>
